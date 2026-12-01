@@ -1,6 +1,6 @@
 {
   "source": "C:\\Users\\garet\\OneDrive\\桌面\\Timetable\\ERB Super Timetable 04_checking 11_20260715_V07_HK239HGCW10_REDO.xlsx",
-  "override_source": "D:\\Codex 2\\projects\\erb-qat7-20261201\\schedule_overrides.json",
+  "override_source": "D:\\Codex 2\\projects\\erb-qat7-slots-20261201\\schedule_overrides.json",
   "override_revision": "V20af",
   "override_confirmation": "Recovered the 2026-08-31 HK239HG CW10 Lesson 3 note from Garett's preserved Chrome timetable and restored it to the central service. No lesson date, time, teacher, ownership, room, duration, or salary row changed.",
   "events": 135,
@@ -9,9 +9,9 @@
   "class_spans": 32,
   "first_lesson_markers": 30,
   "first_personal_lesson_markers": 30,
-  "comparison_baseline": "versions/2026-11-25-V47",
-  "comparison_label": "V48",
-  "changed_in_version": 22,
+  "comparison_baseline": "versions/2026-12-01-V48",
+  "comparison_label": "V49",
+  "changed_in_version": 0,
   "counts": {
     "confirmed": 381,
     "unconfirmed": 49,
@@ -91,5 +91,13 @@
     "previous_class_code": "CW",
     "class_code": "CW12",
     "hour_discrepancy_resolved": true
+  },
+  "rendered_calendar_cards": 459,
+  "qat7_display": {
+    "days": 22,
+    "morning_boxes": 22,
+    "afternoon_boxes": 22,
+    "night_boxes": 0,
+    "source_records_unchanged": true
   }
 }
