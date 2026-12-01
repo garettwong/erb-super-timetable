@@ -1,4 +1,4 @@
-const BUILD_ID = 'v47-cw12-r2-20261125';
+const BUILD_ID = 'v48-qat7-calendar-20261201';
 
 self.addEventListener('install', event => {
   self.skipWaiting();

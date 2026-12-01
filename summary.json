@@ -1,6 +1,6 @@
 {
   "source": "C:\\Users\\garet\\OneDrive\\桌面\\Timetable\\ERB Super Timetable 04_checking 11_20260715_V07_HK239HGCW10_REDO.xlsx",
-  "override_source": "D:\\Codex 2\\projects\\erb-mc244eg3-20261106\\schedule_overrides.json",
+  "override_source": "D:\\Codex 2\\projects\\erb-qat7-20261201\\schedule_overrides.json",
   "override_revision": "V20af",
   "override_confirmation": "Recovered the 2026-08-31 HK239HG CW10 Lesson 3 note from Garett's preserved Chrome timetable and restored it to the central service. No lesson date, time, teacher, ownership, room, duration, or salary row changed.",
   "events": 135,
@@ -9,9 +9,9 @@
   "class_spans": 32,
   "first_lesson_markers": 30,
   "first_personal_lesson_markers": 30,
-  "comparison_baseline": "versions/2026-11-23-V46",
-  "comparison_label": "V47",
-  "changed_in_version": 12,
+  "comparison_baseline": "versions/2026-11-25-V47",
+  "comparison_label": "V48",
+  "changed_in_version": 22,
   "counts": {
     "confirmed": 381,
     "unconfirmed": 49,
@@ -44,7 +44,21 @@
     "November New",
     "December New"
   ],
-  "qat7_source": "2027 Jan-Jun_Booster Calendar_20261105.pdf: YMCA dates; Garett 2026-11-05: 09:30-12:30 and 13:30-17:30.",
+  "qat7_source": {
+    "filename": "[TENTATIVE] CT-QAT7 Calendar.xlsx",
+    "sha256": "93de8e151b29125defd026e8c699010641b0b3e00e47703a95b6ba6516d03e50",
+    "received": "2026-12-01",
+    "sheet": "Full Calendar",
+    "days": 22,
+    "provisional_hours": 154,
+    "dates_unchanged": true,
+    "pending_finish_dates": [
+      "2027-03-22",
+      "2027-03-23"
+    ],
+    "subjects_added": true,
+    "tentative": true
+  },
   "personal_note_update": {
     "id": "ywca-wong-tai-sin-20261120",
     "date": "2026-11-20",

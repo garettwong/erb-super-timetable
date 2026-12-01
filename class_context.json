@@ -3761,14 +3761,14 @@
   {
     "date": "2027-01-15",
     "status": "unconfirmed",
-    "text": "YMCA SEN / (QAT7) / 第1天；09:30-12:30 / 13:30-17:30；地點待確認；與HK239HG LT撞堂",
+    "text": "YMCA SEN / (QAT7) / 第1天；09:30-12:30 營商環境課程 / 13:30-17:30 營商環境課程；地點待確認；與HK239HG LT撞堂（09:30-12:00）",
     "teacher": "待確認",
     "layer": "mine",
     "category": "ymca",
     "category_label": "YMCA SEN",
     "salary_excluded": true,
     "salary_exclusion_reason": "Not counted as confirmed salary; any estimate is maintained privately.",
-    "source": "2027 Jan-Jun_Booster Calendar_20261105.pdf (SHA256 67290eb87f5a3453edfe16501dde4fe489c6e9c6403386e2a0cd0e5c86560ccd), YMCA QAT7 row, day 1 of 22; tutor, hours and venue not stated; date hold added at Garett's request. Garett supplied the daily times on 2026-11-05: 09:30-12:30 and 13:30-17:30.",
+    "source": "[TENTATIVE] CT-QAT7 Calendar.xlsx, Full Calendar, F10:F21 and F26:F41; received2026-12-01. Same22YMCAbooster dates. Daily7h retained provisionally; Mar22/23 final row labels repeat17:00–17:15, intended end requires confirmation. Tentative; tutor assignment and venue not confirmed.",
     "conflict": true,
     "warning_label": "撞堂",
     "salary_pending_reason": "薪酬為獨立暫定估算；任教安排及實際時薪待確認。",
@@ -3783,19 +3783,38 @@
       }
     ],
     "provisional_teaching_hours": 7,
-    "provisional_salary_id": "QAT7-20270115"
+    "provisional_salary_id": "QAT7-20270115",
+    "source_sha256": "93de8e151b29125defd026e8c699010641b0b3e00e47703a95b6ba6516d03e50",
+    "source_revision_date": "2026-12-01",
+    "subject_blocks": [
+      {
+        "start": "09:30",
+        "end": "12:30",
+        "topic": "營商環境課程",
+        "source_label": "營商環境課程 (Day 1/2)",
+        "source_cells": "F10:F21"
+      },
+      {
+        "start": "13:30",
+        "end": "17:30",
+        "topic": "營商環境課程",
+        "source_label": "營商環境課程 (Day 1/2)",
+        "source_cells": "F26:F41"
+      }
+    ],
+    "previous_source": "2027 Jan-Jun_Booster Calendar_20261105.pdf (SHA256 67290eb87f5a3453edfe16501dde4fe489c6e9c6403386e2a0cd0e5c86560ccd), YMCA QAT7 row, day 1 of 22; tutor, hours and venue not stated; date hold added at Garett's request. Garett supplied the daily times on 2026-11-05: 09:30-12:30 and 13:30-17:30."
   },
   {
     "date": "2027-01-18",
     "status": "unconfirmed",
-    "text": "YMCA SEN / (QAT7) / 第2天；09:30-12:30 / 13:30-17:30；地點待確認",
+    "text": "YMCA SEN / (QAT7) / 第2天；09:30-12:30 營商環境課程 / 13:30-17:30 營商環境課程；地點待確認",
     "teacher": "待確認",
     "layer": "mine",
     "category": "ymca",
     "category_label": "YMCA SEN",
     "salary_excluded": true,
     "salary_exclusion_reason": "Not counted as confirmed salary; any estimate is maintained privately.",
-    "source": "2027 Jan-Jun_Booster Calendar_20261105.pdf (SHA256 67290eb87f5a3453edfe16501dde4fe489c6e9c6403386e2a0cd0e5c86560ccd), YMCA QAT7 row, day 2 of 22; tutor, hours and venue not stated; date hold added at Garett's request. Garett supplied the daily times on 2026-11-05: 09:30-12:30 and 13:30-17:30.",
+    "source": "[TENTATIVE] CT-QAT7 Calendar.xlsx, Full Calendar, B48:B59 and B64:B79; received2026-12-01. Same22YMCAbooster dates. Daily7h retained provisionally; Mar22/23 final row labels repeat17:00–17:15, intended end requires confirmation. Tentative; tutor assignment and venue not confirmed.",
     "salary_pending_reason": "薪酬為獨立暫定估算；任教安排及實際時薪待確認。",
     "teaching_blocks": [
       {
@@ -3808,19 +3827,38 @@
       }
     ],
     "provisional_teaching_hours": 7,
-    "provisional_salary_id": "QAT7-20270115"
+    "provisional_salary_id": "QAT7-20270115",
+    "source_sha256": "93de8e151b29125defd026e8c699010641b0b3e00e47703a95b6ba6516d03e50",
+    "source_revision_date": "2026-12-01",
+    "subject_blocks": [
+      {
+        "start": "09:30",
+        "end": "12:30",
+        "topic": "營商環境課程",
+        "source_label": "營商環境課程 (Day2/2)",
+        "source_cells": "B48:B59"
+      },
+      {
+        "start": "13:30",
+        "end": "17:30",
+        "topic": "營商環境課程",
+        "source_label": "營商環境課程 (Day 2/2)",
+        "source_cells": "B64:B79"
+      }
+    ],
+    "previous_source": "2027 Jan-Jun_Booster Calendar_20261105.pdf (SHA256 67290eb87f5a3453edfe16501dde4fe489c6e9c6403386e2a0cd0e5c86560ccd), YMCA QAT7 row, day 2 of 22; tutor, hours and venue not stated; date hold added at Garett's request. Garett supplied the daily times on 2026-11-05: 09:30-12:30 and 13:30-17:30."
   },
   {
     "date": "2027-01-22",
     "status": "unconfirmed",
-    "text": "YMCA SEN / (QAT7) / 第3天；09:30-12:30 / 13:30-17:30；地點待確認",
+    "text": "YMCA SEN / (QAT7) / 第3天；09:30-12:30 辦公室軟件學習課程 / 13:30-17:30 辦公室軟件學習課程；地點待確認",
     "teacher": "待確認",
     "layer": "mine",
     "category": "ymca",
     "category_label": "YMCA SEN",
     "salary_excluded": true,
     "salary_exclusion_reason": "Not counted as confirmed salary; any estimate is maintained privately.",
-    "source": "2027 Jan-Jun_Booster Calendar_20261105.pdf (SHA256 67290eb87f5a3453edfe16501dde4fe489c6e9c6403386e2a0cd0e5c86560ccd), YMCA QAT7 row, day 3 of 22; tutor, hours and venue not stated; date hold added at Garett's request. Garett supplied the daily times on 2026-11-05: 09:30-12:30 and 13:30-17:30.",
+    "source": "[TENTATIVE] CT-QAT7 Calendar.xlsx, Full Calendar, F48:F59 and F64:F79; received2026-12-01. Same22YMCAbooster dates. Daily7h retained provisionally; Mar22/23 final row labels repeat17:00–17:15, intended end requires confirmation. Tentative; tutor assignment and venue not confirmed.",
     "salary_pending_reason": "薪酬為獨立暫定估算；任教安排及實際時薪待確認。",
     "teaching_blocks": [
       {
@@ -3833,19 +3871,38 @@
       }
     ],
     "provisional_teaching_hours": 7,
-    "provisional_salary_id": "QAT7-20270115"
+    "provisional_salary_id": "QAT7-20270115",
+    "source_sha256": "93de8e151b29125defd026e8c699010641b0b3e00e47703a95b6ba6516d03e50",
+    "source_revision_date": "2026-12-01",
+    "subject_blocks": [
+      {
+        "start": "09:30",
+        "end": "12:30",
+        "topic": "辦公室軟件學習課程",
+        "source_label": "辦公室軟件學習課程 (Day 1/8.5)",
+        "source_cells": "F48:F59"
+      },
+      {
+        "start": "13:30",
+        "end": "17:30",
+        "topic": "辦公室軟件學習課程",
+        "source_label": "辦公室軟件學習課程 (Day 1/8.5)",
+        "source_cells": "F64:F79"
+      }
+    ],
+    "previous_source": "2027 Jan-Jun_Booster Calendar_20261105.pdf (SHA256 67290eb87f5a3453edfe16501dde4fe489c6e9c6403386e2a0cd0e5c86560ccd), YMCA QAT7 row, day 3 of 22; tutor, hours and venue not stated; date hold added at Garett's request. Garett supplied the daily times on 2026-11-05: 09:30-12:30 and 13:30-17:30."
   },
   {
     "date": "2027-01-25",
     "status": "unconfirmed",
-    "text": "YMCA SEN / (QAT7) / 第4天；09:30-12:30 / 13:30-17:30；地點待確認",
+    "text": "YMCA SEN / (QAT7) / 第4天；09:30-12:30 辦公室軟件學習課程 / 13:30-17:30 辦公室軟件學習課程；地點待確認",
     "teacher": "待確認",
     "layer": "mine",
     "category": "ymca",
     "category_label": "YMCA SEN",
     "salary_excluded": true,
     "salary_exclusion_reason": "Not counted as confirmed salary; any estimate is maintained privately.",
-    "source": "2027 Jan-Jun_Booster Calendar_20261105.pdf (SHA256 67290eb87f5a3453edfe16501dde4fe489c6e9c6403386e2a0cd0e5c86560ccd), YMCA QAT7 row, day 4 of 22; tutor, hours and venue not stated; date hold added at Garett's request. Garett supplied the daily times on 2026-11-05: 09:30-12:30 and 13:30-17:30.",
+    "source": "[TENTATIVE] CT-QAT7 Calendar.xlsx, Full Calendar, B86:B97 and B102:B117; received2026-12-01. Same22YMCAbooster dates. Daily7h retained provisionally; Mar22/23 final row labels repeat17:00–17:15, intended end requires confirmation. Tentative; tutor assignment and venue not confirmed.",
     "salary_pending_reason": "薪酬為獨立暫定估算；任教安排及實際時薪待確認。",
     "teaching_blocks": [
       {
@@ -3858,19 +3915,38 @@
       }
     ],
     "provisional_teaching_hours": 7,
-    "provisional_salary_id": "QAT7-20270115"
+    "provisional_salary_id": "QAT7-20270115",
+    "source_sha256": "93de8e151b29125defd026e8c699010641b0b3e00e47703a95b6ba6516d03e50",
+    "source_revision_date": "2026-12-01",
+    "subject_blocks": [
+      {
+        "start": "09:30",
+        "end": "12:30",
+        "topic": "辦公室軟件學習課程",
+        "source_label": "辦公室軟件學習課程 (Day 2/8.5)",
+        "source_cells": "B86:B97"
+      },
+      {
+        "start": "13:30",
+        "end": "17:30",
+        "topic": "辦公室軟件學習課程",
+        "source_label": "辦公室軟件學習課程 (Day 2/8.5)",
+        "source_cells": "B102:B117"
+      }
+    ],
+    "previous_source": "2027 Jan-Jun_Booster Calendar_20261105.pdf (SHA256 67290eb87f5a3453edfe16501dde4fe489c6e9c6403386e2a0cd0e5c86560ccd), YMCA QAT7 row, day 4 of 22; tutor, hours and venue not stated; date hold added at Garett's request. Garett supplied the daily times on 2026-11-05: 09:30-12:30 and 13:30-17:30."
   },
   {
     "date": "2027-01-29",
     "status": "unconfirmed",
-    "text": "YMCA SEN / (QAT7) / 第5天；09:30-12:30 / 13:30-17:30；地點待確認",
+    "text": "YMCA SEN / (QAT7) / 第5天；09:30-12:30 辦公室軟件學習課程 / 13:30-17:30 辦公室軟件學習課程；地點待確認",
     "teacher": "待確認",
     "layer": "mine",
     "category": "ymca",
     "category_label": "YMCA SEN",
     "salary_excluded": true,
     "salary_exclusion_reason": "Not counted as confirmed salary; any estimate is maintained privately.",
-    "source": "2027 Jan-Jun_Booster Calendar_20261105.pdf (SHA256 67290eb87f5a3453edfe16501dde4fe489c6e9c6403386e2a0cd0e5c86560ccd), YMCA QAT7 row, day 5 of 22; tutor, hours and venue not stated; date hold added at Garett's request. Garett supplied the daily times on 2026-11-05: 09:30-12:30 and 13:30-17:30.",
+    "source": "[TENTATIVE] CT-QAT7 Calendar.xlsx, Full Calendar, F86:F97 and F102:F117; received2026-12-01. Same22YMCAbooster dates. Daily7h retained provisionally; Mar22/23 final row labels repeat17:00–17:15, intended end requires confirmation. Tentative; tutor assignment and venue not confirmed.",
     "salary_pending_reason": "薪酬為獨立暫定估算；任教安排及實際時薪待確認。",
     "teaching_blocks": [
       {
@@ -3883,19 +3959,38 @@
       }
     ],
     "provisional_teaching_hours": 7,
-    "provisional_salary_id": "QAT7-20270115"
+    "provisional_salary_id": "QAT7-20270115",
+    "source_sha256": "93de8e151b29125defd026e8c699010641b0b3e00e47703a95b6ba6516d03e50",
+    "source_revision_date": "2026-12-01",
+    "subject_blocks": [
+      {
+        "start": "09:30",
+        "end": "12:30",
+        "topic": "辦公室軟件學習課程",
+        "source_label": "辦公室軟件學習課程 (Day 3/8.5)",
+        "source_cells": "F86:F97"
+      },
+      {
+        "start": "13:30",
+        "end": "17:30",
+        "topic": "辦公室軟件學習課程",
+        "source_label": "辦公室軟件學習課程 (Day 3/8.5)",
+        "source_cells": "F102:F117"
+      }
+    ],
+    "previous_source": "2027 Jan-Jun_Booster Calendar_20261105.pdf (SHA256 67290eb87f5a3453edfe16501dde4fe489c6e9c6403386e2a0cd0e5c86560ccd), YMCA QAT7 row, day 5 of 22; tutor, hours and venue not stated; date hold added at Garett's request. Garett supplied the daily times on 2026-11-05: 09:30-12:30 and 13:30-17:30."
   },
   {
     "date": "2027-02-01",
     "status": "unconfirmed",
-    "text": "YMCA SEN / (QAT7) / 第6天；09:30-12:30 / 13:30-17:30；地點待確認",
+    "text": "YMCA SEN / (QAT7) / 第6天；09:30-12:30 辦公室軟件學習課程 / 13:30-17:30 辦公室軟件學習課程；地點待確認",
     "teacher": "待確認",
     "layer": "mine",
     "category": "ymca",
     "category_label": "YMCA SEN",
     "salary_excluded": true,
     "salary_exclusion_reason": "Not counted as confirmed salary; any estimate is maintained privately.",
-    "source": "2027 Jan-Jun_Booster Calendar_20261105.pdf (SHA256 67290eb87f5a3453edfe16501dde4fe489c6e9c6403386e2a0cd0e5c86560ccd), YMCA QAT7 row, day 6 of 22; tutor, hours and venue not stated; date hold added at Garett's request. Garett supplied the daily times on 2026-11-05: 09:30-12:30 and 13:30-17:30.",
+    "source": "[TENTATIVE] CT-QAT7 Calendar.xlsx, Full Calendar, B124:B135 and B140:B155; received2026-12-01. Same22YMCAbooster dates. Daily7h retained provisionally; Mar22/23 final row labels repeat17:00–17:15, intended end requires confirmation. Tentative; tutor assignment and venue not confirmed.",
     "salary_pending_reason": "薪酬為獨立暫定估算；任教安排及實際時薪待確認。",
     "teaching_blocks": [
       {
@@ -3908,19 +4003,38 @@
       }
     ],
     "provisional_teaching_hours": 7,
-    "provisional_salary_id": "QAT7-20270115"
+    "provisional_salary_id": "QAT7-20270115",
+    "source_sha256": "93de8e151b29125defd026e8c699010641b0b3e00e47703a95b6ba6516d03e50",
+    "source_revision_date": "2026-12-01",
+    "subject_blocks": [
+      {
+        "start": "09:30",
+        "end": "12:30",
+        "topic": "辦公室軟件學習課程",
+        "source_label": "辦公室軟件學習課程 (Day 4/8.5)",
+        "source_cells": "B124:B135"
+      },
+      {
+        "start": "13:30",
+        "end": "17:30",
+        "topic": "辦公室軟件學習課程",
+        "source_label": "辦公室軟件學習課程 (Day 4/8.5)",
+        "source_cells": "B140:B155"
+      }
+    ],
+    "previous_source": "2027 Jan-Jun_Booster Calendar_20261105.pdf (SHA256 67290eb87f5a3453edfe16501dde4fe489c6e9c6403386e2a0cd0e5c86560ccd), YMCA QAT7 row, day 6 of 22; tutor, hours and venue not stated; date hold added at Garett's request. Garett supplied the daily times on 2026-11-05: 09:30-12:30 and 13:30-17:30."
   },
   {
     "date": "2027-02-05",
     "status": "unconfirmed",
-    "text": "YMCA SEN / (QAT7) / 第7天；09:30-12:30 / 13:30-17:30；地點待確認",
+    "text": "YMCA SEN / (QAT7) / 第7天；09:30-12:30 辦公室軟件學習課程 / 13:30-17:30 辦公室軟件學習課程；地點待確認",
     "teacher": "待確認",
     "layer": "mine",
     "category": "ymca",
     "category_label": "YMCA SEN",
     "salary_excluded": true,
     "salary_exclusion_reason": "Not counted as confirmed salary; any estimate is maintained privately.",
-    "source": "2027 Jan-Jun_Booster Calendar_20261105.pdf (SHA256 67290eb87f5a3453edfe16501dde4fe489c6e9c6403386e2a0cd0e5c86560ccd), YMCA QAT7 row, day 7 of 22; tutor, hours and venue not stated; date hold added at Garett's request. Garett supplied the daily times on 2026-11-05: 09:30-12:30 and 13:30-17:30.",
+    "source": "[TENTATIVE] CT-QAT7 Calendar.xlsx, Full Calendar, F124:F135 and F140:F155; received2026-12-01. Same22YMCAbooster dates. Daily7h retained provisionally; Mar22/23 final row labels repeat17:00–17:15, intended end requires confirmation. Tentative; tutor assignment and venue not confirmed.",
     "salary_pending_reason": "薪酬為獨立暫定估算；任教安排及實際時薪待確認。",
     "teaching_blocks": [
       {
@@ -3933,19 +4047,38 @@
       }
     ],
     "provisional_teaching_hours": 7,
-    "provisional_salary_id": "QAT7-20270115"
+    "provisional_salary_id": "QAT7-20270115",
+    "source_sha256": "93de8e151b29125defd026e8c699010641b0b3e00e47703a95b6ba6516d03e50",
+    "source_revision_date": "2026-12-01",
+    "subject_blocks": [
+      {
+        "start": "09:30",
+        "end": "12:30",
+        "topic": "辦公室軟件學習課程",
+        "source_label": "辦公室軟件學習課程 (Day 5/8.5)",
+        "source_cells": "F124:F135"
+      },
+      {
+        "start": "13:30",
+        "end": "17:30",
+        "topic": "辦公室軟件學習課程",
+        "source_label": "辦公室軟件學習課程 (Day 5/8.5)",
+        "source_cells": "F140:F155"
+      }
+    ],
+    "previous_source": "2027 Jan-Jun_Booster Calendar_20261105.pdf (SHA256 67290eb87f5a3453edfe16501dde4fe489c6e9c6403386e2a0cd0e5c86560ccd), YMCA QAT7 row, day 7 of 22; tutor, hours and venue not stated; date hold added at Garett's request. Garett supplied the daily times on 2026-11-05: 09:30-12:30 and 13:30-17:30."
   },
   {
     "date": "2027-02-12",
     "status": "unconfirmed",
-    "text": "YMCA SEN / (QAT7) / 第8天；09:30-12:30 / 13:30-17:30；地點待確認",
+    "text": "YMCA SEN / (QAT7) / 第8天；09:30-12:30 辦公室軟件學習課程 / 13:30-17:30 辦公室軟件學習課程；地點待確認",
     "teacher": "待確認",
     "layer": "mine",
     "category": "ymca",
     "category_label": "YMCA SEN",
     "salary_excluded": true,
     "salary_exclusion_reason": "Not counted as confirmed salary; any estimate is maintained privately.",
-    "source": "2027 Jan-Jun_Booster Calendar_20261105.pdf (SHA256 67290eb87f5a3453edfe16501dde4fe489c6e9c6403386e2a0cd0e5c86560ccd), YMCA QAT7 row, day 8 of 22; tutor, hours and venue not stated; date hold added at Garett's request. Garett supplied the daily times on 2026-11-05: 09:30-12:30 and 13:30-17:30.",
+    "source": "[TENTATIVE] CT-QAT7 Calendar.xlsx, Full Calendar, F162:F173 and F178:F193; received2026-12-01. Same22YMCAbooster dates. Daily7h retained provisionally; Mar22/23 final row labels repeat17:00–17:15, intended end requires confirmation. Tentative; tutor assignment and venue not confirmed.",
     "salary_pending_reason": "薪酬為獨立暫定估算；任教安排及實際時薪待確認。",
     "teaching_blocks": [
       {
@@ -3958,19 +4091,38 @@
       }
     ],
     "provisional_teaching_hours": 7,
-    "provisional_salary_id": "QAT7-20270115"
+    "provisional_salary_id": "QAT7-20270115",
+    "source_sha256": "93de8e151b29125defd026e8c699010641b0b3e00e47703a95b6ba6516d03e50",
+    "source_revision_date": "2026-12-01",
+    "subject_blocks": [
+      {
+        "start": "09:30",
+        "end": "12:30",
+        "topic": "辦公室軟件學習課程",
+        "source_label": "辦公室軟件學習課程 (Day 6/8.5)",
+        "source_cells": "F162:F173"
+      },
+      {
+        "start": "13:30",
+        "end": "17:30",
+        "topic": "辦公室軟件學習課程",
+        "source_label": "辦公室軟件學習課程 (Day 6/8.5)",
+        "source_cells": "F178:F193"
+      }
+    ],
+    "previous_source": "2027 Jan-Jun_Booster Calendar_20261105.pdf (SHA256 67290eb87f5a3453edfe16501dde4fe489c6e9c6403386e2a0cd0e5c86560ccd), YMCA QAT7 row, day 8 of 22; tutor, hours and venue not stated; date hold added at Garett's request. Garett supplied the daily times on 2026-11-05: 09:30-12:30 and 13:30-17:30."
   },
   {
     "date": "2027-02-15",
     "status": "unconfirmed",
-    "text": "YMCA SEN / (QAT7) / 第9天；09:30-12:30 / 13:30-17:30；地點待確認",
+    "text": "YMCA SEN / (QAT7) / 第9天；09:30-12:30 辦公室軟件學習課程 / 13:30-17:30 辦公室軟件學習課程；地點待確認",
     "teacher": "待確認",
     "layer": "mine",
     "category": "ymca",
     "category_label": "YMCA SEN",
     "salary_excluded": true,
     "salary_exclusion_reason": "Not counted as confirmed salary; any estimate is maintained privately.",
-    "source": "2027 Jan-Jun_Booster Calendar_20261105.pdf (SHA256 67290eb87f5a3453edfe16501dde4fe489c6e9c6403386e2a0cd0e5c86560ccd), YMCA QAT7 row, day 9 of 22; tutor, hours and venue not stated; date hold added at Garett's request. Garett supplied the daily times on 2026-11-05: 09:30-12:30 and 13:30-17:30.",
+    "source": "[TENTATIVE] CT-QAT7 Calendar.xlsx, Full Calendar, B200:B211 and B216:B231; received2026-12-01. Same22YMCAbooster dates. Daily7h retained provisionally; Mar22/23 final row labels repeat17:00–17:15, intended end requires confirmation. Tentative; tutor assignment and venue not confirmed.",
     "salary_pending_reason": "薪酬為獨立暫定估算；任教安排及實際時薪待確認。",
     "teaching_blocks": [
       {
@@ -3983,19 +4135,38 @@
       }
     ],
     "provisional_teaching_hours": 7,
-    "provisional_salary_id": "QAT7-20270115"
+    "provisional_salary_id": "QAT7-20270115",
+    "source_sha256": "93de8e151b29125defd026e8c699010641b0b3e00e47703a95b6ba6516d03e50",
+    "source_revision_date": "2026-12-01",
+    "subject_blocks": [
+      {
+        "start": "09:30",
+        "end": "12:30",
+        "topic": "辦公室軟件學習課程",
+        "source_label": "辦公室軟件學習課程 (Day 7/8.5)",
+        "source_cells": "B200:B211"
+      },
+      {
+        "start": "13:30",
+        "end": "17:30",
+        "topic": "辦公室軟件學習課程",
+        "source_label": "辦公室軟件學習課程 (Day 7/8.5)",
+        "source_cells": "B216:B231"
+      }
+    ],
+    "previous_source": "2027 Jan-Jun_Booster Calendar_20261105.pdf (SHA256 67290eb87f5a3453edfe16501dde4fe489c6e9c6403386e2a0cd0e5c86560ccd), YMCA QAT7 row, day 9 of 22; tutor, hours and venue not stated; date hold added at Garett's request. Garett supplied the daily times on 2026-11-05: 09:30-12:30 and 13:30-17:30."
   },
   {
     "date": "2027-02-19",
     "status": "unconfirmed",
-    "text": "YMCA SEN / (QAT7) / 第10天；09:30-12:30 / 13:30-17:30；地點待確認",
+    "text": "YMCA SEN / (QAT7) / 第10天；09:30-12:30 辦公室軟件學習課程 / 13:30-17:30 辦公室軟件學習課程；地點待確認",
     "teacher": "待確認",
     "layer": "mine",
     "category": "ymca",
     "category_label": "YMCA SEN",
     "salary_excluded": true,
     "salary_exclusion_reason": "Not counted as confirmed salary; any estimate is maintained privately.",
-    "source": "2027 Jan-Jun_Booster Calendar_20261105.pdf (SHA256 67290eb87f5a3453edfe16501dde4fe489c6e9c6403386e2a0cd0e5c86560ccd), YMCA QAT7 row, day 10 of 22; tutor, hours and venue not stated; date hold added at Garett's request. Garett supplied the daily times on 2026-11-05: 09:30-12:30 and 13:30-17:30.",
+    "source": "[TENTATIVE] CT-QAT7 Calendar.xlsx, Full Calendar, F200:F211 and F216:F231; received2026-12-01. Same22YMCAbooster dates. Daily7h retained provisionally; Mar22/23 final row labels repeat17:00–17:15, intended end requires confirmation. Tentative; tutor assignment and venue not confirmed.",
     "salary_pending_reason": "薪酬為獨立暫定估算；任教安排及實際時薪待確認。",
     "teaching_blocks": [
       {
@@ -4008,19 +4179,38 @@
       }
     ],
     "provisional_teaching_hours": 7,
-    "provisional_salary_id": "QAT7-20270115"
+    "provisional_salary_id": "QAT7-20270115",
+    "source_sha256": "93de8e151b29125defd026e8c699010641b0b3e00e47703a95b6ba6516d03e50",
+    "source_revision_date": "2026-12-01",
+    "subject_blocks": [
+      {
+        "start": "09:30",
+        "end": "12:30",
+        "topic": "辦公室軟件學習課程",
+        "source_label": "辦公室軟件學習課程 (Day 8/8.5)",
+        "source_cells": "F200:F211"
+      },
+      {
+        "start": "13:30",
+        "end": "17:30",
+        "topic": "辦公室軟件學習課程",
+        "source_label": "辦公室軟件學習課程 (Day 8/8.5)",
+        "source_cells": "F216:F231"
+      }
+    ],
+    "previous_source": "2027 Jan-Jun_Booster Calendar_20261105.pdf (SHA256 67290eb87f5a3453edfe16501dde4fe489c6e9c6403386e2a0cd0e5c86560ccd), YMCA QAT7 row, day 10 of 22; tutor, hours and venue not stated; date hold added at Garett's request. Garett supplied the daily times on 2026-11-05: 09:30-12:30 and 13:30-17:30."
   },
   {
     "date": "2027-02-22",
     "status": "unconfirmed",
-    "text": "YMCA SEN / (QAT7) / 第11天；09:30-12:30 / 13:30-17:30；地點待確認",
+    "text": "YMCA SEN / (QAT7) / 第11天；09:30-12:30 辦公室軟件學習課程 / 13:30-17:30 商業溝通技巧課程；地點待確認",
     "teacher": "待確認",
     "layer": "mine",
     "category": "ymca",
     "category_label": "YMCA SEN",
     "salary_excluded": true,
     "salary_exclusion_reason": "Not counted as confirmed salary; any estimate is maintained privately.",
-    "source": "2027 Jan-Jun_Booster Calendar_20261105.pdf (SHA256 67290eb87f5a3453edfe16501dde4fe489c6e9c6403386e2a0cd0e5c86560ccd), YMCA QAT7 row, day 11 of 22; tutor, hours and venue not stated; date hold added at Garett's request. Garett supplied the daily times on 2026-11-05: 09:30-12:30 and 13:30-17:30.",
+    "source": "[TENTATIVE] CT-QAT7 Calendar.xlsx, Full Calendar, B238:B249 and B254:B269; received2026-12-01. Same22YMCAbooster dates. Daily7h retained provisionally; Mar22/23 final row labels repeat17:00–17:15, intended end requires confirmation. Tentative; tutor assignment and venue not confirmed.",
     "salary_pending_reason": "薪酬為獨立暫定估算；任教安排及實際時薪待確認。",
     "teaching_blocks": [
       {
@@ -4033,19 +4223,38 @@
       }
     ],
     "provisional_teaching_hours": 7,
-    "provisional_salary_id": "QAT7-20270115"
+    "provisional_salary_id": "QAT7-20270115",
+    "source_sha256": "93de8e151b29125defd026e8c699010641b0b3e00e47703a95b6ba6516d03e50",
+    "source_revision_date": "2026-12-01",
+    "subject_blocks": [
+      {
+        "start": "09:30",
+        "end": "12:30",
+        "topic": "辦公室軟件學習課程",
+        "source_label": "辦公室軟件學習課程 (Day 8.5/8.5)",
+        "source_cells": "B238:B249"
+      },
+      {
+        "start": "13:30",
+        "end": "17:30",
+        "topic": "商業溝通技巧課程",
+        "source_label": "商業溝通技巧課程 (Day 1/6)",
+        "source_cells": "B254:B269"
+      }
+    ],
+    "previous_source": "2027 Jan-Jun_Booster Calendar_20261105.pdf (SHA256 67290eb87f5a3453edfe16501dde4fe489c6e9c6403386e2a0cd0e5c86560ccd), YMCA QAT7 row, day 11 of 22; tutor, hours and venue not stated; date hold added at Garett's request. Garett supplied the daily times on 2026-11-05: 09:30-12:30 and 13:30-17:30."
   },
   {
     "date": "2027-02-26",
     "status": "unconfirmed",
-    "text": "YMCA SEN / (QAT7) / 第12天；09:30-12:30 / 13:30-17:30；地點待確認",
+    "text": "YMCA SEN / (QAT7) / 第12天；09:30-12:30 商業溝通技巧課程 / 13:30-17:30 商業溝通技巧課程；地點待確認",
     "teacher": "待確認",
     "layer": "mine",
     "category": "ymca",
     "category_label": "YMCA SEN",
     "salary_excluded": true,
     "salary_exclusion_reason": "Not counted as confirmed salary; any estimate is maintained privately.",
-    "source": "2027 Jan-Jun_Booster Calendar_20261105.pdf (SHA256 67290eb87f5a3453edfe16501dde4fe489c6e9c6403386e2a0cd0e5c86560ccd), YMCA QAT7 row, day 12 of 22; tutor, hours and venue not stated; date hold added at Garett's request. Garett supplied the daily times on 2026-11-05: 09:30-12:30 and 13:30-17:30.",
+    "source": "[TENTATIVE] CT-QAT7 Calendar.xlsx, Full Calendar, F238:F249 and F254:F269; received2026-12-01. Same22YMCAbooster dates. Daily7h retained provisionally; Mar22/23 final row labels repeat17:00–17:15, intended end requires confirmation. Tentative; tutor assignment and venue not confirmed.",
     "salary_pending_reason": "薪酬為獨立暫定估算；任教安排及實際時薪待確認。",
     "teaching_blocks": [
       {
@@ -4058,19 +4267,38 @@
       }
     ],
     "provisional_teaching_hours": 7,
-    "provisional_salary_id": "QAT7-20270115"
+    "provisional_salary_id": "QAT7-20270115",
+    "source_sha256": "93de8e151b29125defd026e8c699010641b0b3e00e47703a95b6ba6516d03e50",
+    "source_revision_date": "2026-12-01",
+    "subject_blocks": [
+      {
+        "start": "09:30",
+        "end": "12:30",
+        "topic": "商業溝通技巧課程",
+        "source_label": "商業溝通技巧課程 (Day 1/6)",
+        "source_cells": "F238:F249"
+      },
+      {
+        "start": "13:30",
+        "end": "17:30",
+        "topic": "商業溝通技巧課程",
+        "source_label": "商業溝通技巧課程 (Day 2/6)",
+        "source_cells": "F254:F269"
+      }
+    ],
+    "previous_source": "2027 Jan-Jun_Booster Calendar_20261105.pdf (SHA256 67290eb87f5a3453edfe16501dde4fe489c6e9c6403386e2a0cd0e5c86560ccd), YMCA QAT7 row, day 12 of 22; tutor, hours and venue not stated; date hold added at Garett's request. Garett supplied the daily times on 2026-11-05: 09:30-12:30 and 13:30-17:30."
   },
   {
     "date": "2027-03-01",
     "status": "unconfirmed",
-    "text": "YMCA SEN / (QAT7) / 第13天；09:30-12:30 / 13:30-17:30；地點待確認",
+    "text": "YMCA SEN / (QAT7) / 第13天；09:30-12:30 商業溝通技巧課程 / 13:30-17:30 商業溝通技巧課程；地點待確認",
     "teacher": "待確認",
     "layer": "mine",
     "category": "ymca",
     "category_label": "YMCA SEN",
     "salary_excluded": true,
     "salary_exclusion_reason": "Not counted as confirmed salary; any estimate is maintained privately.",
-    "source": "2027 Jan-Jun_Booster Calendar_20261105.pdf (SHA256 67290eb87f5a3453edfe16501dde4fe489c6e9c6403386e2a0cd0e5c86560ccd), YMCA QAT7 row, day 13 of 22; tutor, hours and venue not stated; date hold added at Garett's request. Garett supplied the daily times on 2026-11-05: 09:30-12:30 and 13:30-17:30.",
+    "source": "[TENTATIVE] CT-QAT7 Calendar.xlsx, Full Calendar, B276:B287 and B292:B307; received2026-12-01. Same22YMCAbooster dates. Daily7h retained provisionally; Mar22/23 final row labels repeat17:00–17:15, intended end requires confirmation. Tentative; tutor assignment and venue not confirmed.",
     "salary_pending_reason": "薪酬為獨立暫定估算；任教安排及實際時薪待確認。",
     "teaching_blocks": [
       {
@@ -4083,19 +4311,38 @@
       }
     ],
     "provisional_teaching_hours": 7,
-    "provisional_salary_id": "QAT7-20270115"
+    "provisional_salary_id": "QAT7-20270115",
+    "source_sha256": "93de8e151b29125defd026e8c699010641b0b3e00e47703a95b6ba6516d03e50",
+    "source_revision_date": "2026-12-01",
+    "subject_blocks": [
+      {
+        "start": "09:30",
+        "end": "12:30",
+        "topic": "商業溝通技巧課程",
+        "source_label": "商業溝通技巧課程 (Day 2/6)",
+        "source_cells": "B276:B287"
+      },
+      {
+        "start": "13:30",
+        "end": "17:30",
+        "topic": "商業溝通技巧課程",
+        "source_label": "商業溝通技巧課程 (Day 3/6)",
+        "source_cells": "B292:B307"
+      }
+    ],
+    "previous_source": "2027 Jan-Jun_Booster Calendar_20261105.pdf (SHA256 67290eb87f5a3453edfe16501dde4fe489c6e9c6403386e2a0cd0e5c86560ccd), YMCA QAT7 row, day 13 of 22; tutor, hours and venue not stated; date hold added at Garett's request. Garett supplied the daily times on 2026-11-05: 09:30-12:30 and 13:30-17:30."
   },
   {
     "date": "2027-03-05",
     "status": "unconfirmed",
-    "text": "YMCA SEN / (QAT7) / 第14天；09:30-12:30 / 13:30-17:30；地點待確認",
+    "text": "YMCA SEN / (QAT7) / 第14天；09:30-12:30 商業溝通技巧課程 / 13:30-17:30 商業溝通技巧課程；地點待確認",
     "teacher": "待確認",
     "layer": "mine",
     "category": "ymca",
     "category_label": "YMCA SEN",
     "salary_excluded": true,
     "salary_exclusion_reason": "Not counted as confirmed salary; any estimate is maintained privately.",
-    "source": "2027 Jan-Jun_Booster Calendar_20261105.pdf (SHA256 67290eb87f5a3453edfe16501dde4fe489c6e9c6403386e2a0cd0e5c86560ccd), YMCA QAT7 row, day 14 of 22; tutor, hours and venue not stated; date hold added at Garett's request. Garett supplied the daily times on 2026-11-05: 09:30-12:30 and 13:30-17:30.",
+    "source": "[TENTATIVE] CT-QAT7 Calendar.xlsx, Full Calendar, F276:F287 and F292:F307; received2026-12-01. Same22YMCAbooster dates. Daily7h retained provisionally; Mar22/23 final row labels repeat17:00–17:15, intended end requires confirmation. Tentative; tutor assignment and venue not confirmed.",
     "salary_pending_reason": "薪酬為獨立暫定估算；任教安排及實際時薪待確認。",
     "teaching_blocks": [
       {
@@ -4108,19 +4355,38 @@
       }
     ],
     "provisional_teaching_hours": 7,
-    "provisional_salary_id": "QAT7-20270115"
+    "provisional_salary_id": "QAT7-20270115",
+    "source_sha256": "93de8e151b29125defd026e8c699010641b0b3e00e47703a95b6ba6516d03e50",
+    "source_revision_date": "2026-12-01",
+    "subject_blocks": [
+      {
+        "start": "09:30",
+        "end": "12:30",
+        "topic": "商業溝通技巧課程",
+        "source_label": "商業溝通技巧課程 (Day 3/6)",
+        "source_cells": "F276:F287"
+      },
+      {
+        "start": "13:30",
+        "end": "17:30",
+        "topic": "商業溝通技巧課程",
+        "source_label": "商業溝通技巧課程 (Day 4/6)",
+        "source_cells": "F292:F307"
+      }
+    ],
+    "previous_source": "2027 Jan-Jun_Booster Calendar_20261105.pdf (SHA256 67290eb87f5a3453edfe16501dde4fe489c6e9c6403386e2a0cd0e5c86560ccd), YMCA QAT7 row, day 14 of 22; tutor, hours and venue not stated; date hold added at Garett's request. Garett supplied the daily times on 2026-11-05: 09:30-12:30 and 13:30-17:30."
   },
   {
     "date": "2027-03-08",
     "status": "unconfirmed",
-    "text": "YMCA SEN / (QAT7) / 第15天；09:30-12:30 / 13:30-17:30；地點待確認",
+    "text": "YMCA SEN / (QAT7) / 第15天；09:30-12:30 商業溝通技巧課程 / 13:30-17:30 商業溝通技巧課程；地點待確認",
     "teacher": "待確認",
     "layer": "mine",
     "category": "ymca",
     "category_label": "YMCA SEN",
     "salary_excluded": true,
     "salary_exclusion_reason": "Not counted as confirmed salary; any estimate is maintained privately.",
-    "source": "2027 Jan-Jun_Booster Calendar_20261105.pdf (SHA256 67290eb87f5a3453edfe16501dde4fe489c6e9c6403386e2a0cd0e5c86560ccd), YMCA QAT7 row, day 15 of 22; tutor, hours and venue not stated; date hold added at Garett's request. Garett supplied the daily times on 2026-11-05: 09:30-12:30 and 13:30-17:30.",
+    "source": "[TENTATIVE] CT-QAT7 Calendar.xlsx, Full Calendar, B314:B325 and B330:B345; received2026-12-01. Same22YMCAbooster dates. Daily7h retained provisionally; Mar22/23 final row labels repeat17:00–17:15, intended end requires confirmation. Tentative; tutor assignment and venue not confirmed.",
     "salary_pending_reason": "薪酬為獨立暫定估算；任教安排及實際時薪待確認。",
     "teaching_blocks": [
       {
@@ -4133,19 +4399,38 @@
       }
     ],
     "provisional_teaching_hours": 7,
-    "provisional_salary_id": "QAT7-20270115"
+    "provisional_salary_id": "QAT7-20270115",
+    "source_sha256": "93de8e151b29125defd026e8c699010641b0b3e00e47703a95b6ba6516d03e50",
+    "source_revision_date": "2026-12-01",
+    "subject_blocks": [
+      {
+        "start": "09:30",
+        "end": "12:30",
+        "topic": "商業溝通技巧課程",
+        "source_label": "商業溝通技巧課程 (Day 4/6)",
+        "source_cells": "B314:B325"
+      },
+      {
+        "start": "13:30",
+        "end": "17:30",
+        "topic": "商業溝通技巧課程",
+        "source_label": "商業溝通技巧課程 (Day 5/6)",
+        "source_cells": "B330:B345"
+      }
+    ],
+    "previous_source": "2027 Jan-Jun_Booster Calendar_20261105.pdf (SHA256 67290eb87f5a3453edfe16501dde4fe489c6e9c6403386e2a0cd0e5c86560ccd), YMCA QAT7 row, day 15 of 22; tutor, hours and venue not stated; date hold added at Garett's request. Garett supplied the daily times on 2026-11-05: 09:30-12:30 and 13:30-17:30."
   },
   {
     "date": "2027-03-12",
     "status": "unconfirmed",
-    "text": "YMCA SEN / (QAT7) / 第16天；09:30-12:30 / 13:30-17:30；地點待確認",
+    "text": "YMCA SEN / (QAT7) / 第16天；09:30-12:30 商業溝通技巧課程 / 13:30-17:30 商業溝通技巧課程；地點待確認",
     "teacher": "待確認",
     "layer": "mine",
     "category": "ymca",
     "category_label": "YMCA SEN",
     "salary_excluded": true,
     "salary_exclusion_reason": "Not counted as confirmed salary; any estimate is maintained privately.",
-    "source": "2027 Jan-Jun_Booster Calendar_20261105.pdf (SHA256 67290eb87f5a3453edfe16501dde4fe489c6e9c6403386e2a0cd0e5c86560ccd), YMCA QAT7 row, day 16 of 22; tutor, hours and venue not stated; date hold added at Garett's request. Garett supplied the daily times on 2026-11-05: 09:30-12:30 and 13:30-17:30.",
+    "source": "[TENTATIVE] CT-QAT7 Calendar.xlsx, Full Calendar, F314:F325 and F330:F345; received2026-12-01. Same22YMCAbooster dates. Daily7h retained provisionally; Mar22/23 final row labels repeat17:00–17:15, intended end requires confirmation. Tentative; tutor assignment and venue not confirmed.",
     "salary_pending_reason": "薪酬為獨立暫定估算；任教安排及實際時薪待確認。",
     "teaching_blocks": [
       {
@@ -4158,19 +4443,38 @@
       }
     ],
     "provisional_teaching_hours": 7,
-    "provisional_salary_id": "QAT7-20270115"
+    "provisional_salary_id": "QAT7-20270115",
+    "source_sha256": "93de8e151b29125defd026e8c699010641b0b3e00e47703a95b6ba6516d03e50",
+    "source_revision_date": "2026-12-01",
+    "subject_blocks": [
+      {
+        "start": "09:30",
+        "end": "12:30",
+        "topic": "商業溝通技巧課程",
+        "source_label": "商業溝通技巧課程 (Day 5/6)",
+        "source_cells": "F314:F325"
+      },
+      {
+        "start": "13:30",
+        "end": "17:30",
+        "topic": "商業溝通技巧課程",
+        "source_label": "商業溝通技巧課程 (Day 6/6)",
+        "source_cells": "F330:F345"
+      }
+    ],
+    "previous_source": "2027 Jan-Jun_Booster Calendar_20261105.pdf (SHA256 67290eb87f5a3453edfe16501dde4fe489c6e9c6403386e2a0cd0e5c86560ccd), YMCA QAT7 row, day 16 of 22; tutor, hours and venue not stated; date hold added at Garett's request. Garett supplied the daily times on 2026-11-05: 09:30-12:30 and 13:30-17:30."
   },
   {
     "date": "2027-03-15",
     "status": "unconfirmed",
-    "text": "YMCA SEN / (QAT7) / 第17天；09:30-12:30 / 13:30-17:30；地點待確認",
+    "text": "YMCA SEN / (QAT7) / 第17天；09:30-12:30 商業溝通技巧課程 / 13:30-17:30 溝通傳意課程；地點待確認",
     "teacher": "待確認",
     "layer": "mine",
     "category": "ymca",
     "category_label": "YMCA SEN",
     "salary_excluded": true,
     "salary_exclusion_reason": "Not counted as confirmed salary; any estimate is maintained privately.",
-    "source": "2027 Jan-Jun_Booster Calendar_20261105.pdf (SHA256 67290eb87f5a3453edfe16501dde4fe489c6e9c6403386e2a0cd0e5c86560ccd), YMCA QAT7 row, day 17 of 22; tutor, hours and venue not stated; date hold added at Garett's request. Garett supplied the daily times on 2026-11-05: 09:30-12:30 and 13:30-17:30.",
+    "source": "[TENTATIVE] CT-QAT7 Calendar.xlsx, Full Calendar, B352:B363 and B368:B383; received2026-12-01. Same22YMCAbooster dates. Daily7h retained provisionally; Mar22/23 final row labels repeat17:00–17:15, intended end requires confirmation. Tentative; tutor assignment and venue not confirmed.",
     "salary_pending_reason": "薪酬為獨立暫定估算；任教安排及實際時薪待確認。",
     "teaching_blocks": [
       {
@@ -4183,19 +4487,38 @@
       }
     ],
     "provisional_teaching_hours": 7,
-    "provisional_salary_id": "QAT7-20270115"
+    "provisional_salary_id": "QAT7-20270115",
+    "source_sha256": "93de8e151b29125defd026e8c699010641b0b3e00e47703a95b6ba6516d03e50",
+    "source_revision_date": "2026-12-01",
+    "subject_blocks": [
+      {
+        "start": "09:30",
+        "end": "12:30",
+        "topic": "商業溝通技巧課程",
+        "source_label": "商業溝通技巧課程 (Day 6/6)",
+        "source_cells": "B352:B363"
+      },
+      {
+        "start": "13:30",
+        "end": "17:30",
+        "topic": "溝通傳意課程",
+        "source_label": "溝通傳意課程 (Day 1/5)",
+        "source_cells": "B368:B383"
+      }
+    ],
+    "previous_source": "2027 Jan-Jun_Booster Calendar_20261105.pdf (SHA256 67290eb87f5a3453edfe16501dde4fe489c6e9c6403386e2a0cd0e5c86560ccd), YMCA QAT7 row, day 17 of 22; tutor, hours and venue not stated; date hold added at Garett's request. Garett supplied the daily times on 2026-11-05: 09:30-12:30 and 13:30-17:30."
   },
   {
     "date": "2027-03-19",
     "status": "unconfirmed",
-    "text": "YMCA SEN / (QAT7) / 第18天；09:30-12:30 / 13:30-17:30；地點待確認",
+    "text": "YMCA SEN / (QAT7) / 第18天；09:30-12:30 溝通傳意課程 / 13:30-17:30 溝通傳意課程；地點待確認",
     "teacher": "待確認",
     "layer": "mine",
     "category": "ymca",
     "category_label": "YMCA SEN",
     "salary_excluded": true,
     "salary_exclusion_reason": "Not counted as confirmed salary; any estimate is maintained privately.",
-    "source": "2027 Jan-Jun_Booster Calendar_20261105.pdf (SHA256 67290eb87f5a3453edfe16501dde4fe489c6e9c6403386e2a0cd0e5c86560ccd), YMCA QAT7 row, day 18 of 22; tutor, hours and venue not stated; date hold added at Garett's request. Garett supplied the daily times on 2026-11-05: 09:30-12:30 and 13:30-17:30.",
+    "source": "[TENTATIVE] CT-QAT7 Calendar.xlsx, Full Calendar, F352:F363 and F368:F383; received2026-12-01. Same22YMCAbooster dates. Daily7h retained provisionally; Mar22/23 final row labels repeat17:00–17:15, intended end requires confirmation. Tentative; tutor assignment and venue not confirmed.",
     "salary_pending_reason": "薪酬為獨立暫定估算；任教安排及實際時薪待確認。",
     "teaching_blocks": [
       {
@@ -4208,19 +4531,38 @@
       }
     ],
     "provisional_teaching_hours": 7,
-    "provisional_salary_id": "QAT7-20270115"
+    "provisional_salary_id": "QAT7-20270115",
+    "source_sha256": "93de8e151b29125defd026e8c699010641b0b3e00e47703a95b6ba6516d03e50",
+    "source_revision_date": "2026-12-01",
+    "subject_blocks": [
+      {
+        "start": "09:30",
+        "end": "12:30",
+        "topic": "溝通傳意課程",
+        "source_label": "溝通傳意課程 (Day 1/5)",
+        "source_cells": "F352:F363"
+      },
+      {
+        "start": "13:30",
+        "end": "17:30",
+        "topic": "溝通傳意課程",
+        "source_label": "溝通傳意課程 (Day 2/5)",
+        "source_cells": "F368:F383"
+      }
+    ],
+    "previous_source": "2027 Jan-Jun_Booster Calendar_20261105.pdf (SHA256 67290eb87f5a3453edfe16501dde4fe489c6e9c6403386e2a0cd0e5c86560ccd), YMCA QAT7 row, day 18 of 22; tutor, hours and venue not stated; date hold added at Garett's request. Garett supplied the daily times on 2026-11-05: 09:30-12:30 and 13:30-17:30."
   },
   {
     "date": "2027-03-22",
     "status": "unconfirmed",
-    "text": "YMCA SEN / (QAT7) / 第19天；09:30-12:30 / 13:30-17:30；地點待確認",
+    "text": "YMCA SEN / (QAT7) / 第19天；09:30-12:30 溝通傳意課程 / 13:30-17:30 溝通傳意課程；地點待確認；暫留17:30，下課時間待確認（原表末兩列重複17:00-17:15）",
     "teacher": "待確認",
     "layer": "mine",
     "category": "ymca",
     "category_label": "YMCA SEN",
     "salary_excluded": true,
     "salary_exclusion_reason": "Not counted as confirmed salary; any estimate is maintained privately.",
-    "source": "2027 Jan-Jun_Booster Calendar_20261105.pdf (SHA256 67290eb87f5a3453edfe16501dde4fe489c6e9c6403386e2a0cd0e5c86560ccd), YMCA QAT7 row, day 19 of 22; tutor, hours and venue not stated; date hold added at Garett's request. Garett supplied the daily times on 2026-11-05: 09:30-12:30 and 13:30-17:30.",
+    "source": "[TENTATIVE] CT-QAT7 Calendar.xlsx, Full Calendar, B390:B401 and B406:B421; received2026-12-01. Same22YMCAbooster dates. Daily7h retained provisionally; Mar22/23 final row labels repeat17:00–17:15, intended end requires confirmation. Tentative; tutor assignment and venue not confirmed.",
     "salary_pending_reason": "薪酬為獨立暫定估算；任教安排及實際時薪待確認。",
     "teaching_blocks": [
       {
@@ -4233,19 +4575,43 @@
       }
     ],
     "provisional_teaching_hours": 7,
-    "provisional_salary_id": "QAT7-20270115"
+    "provisional_salary_id": "QAT7-20270115",
+    "end_time_pending": true,
+    "warning_label": "時間待核",
+    "source_sha256": "93de8e151b29125defd026e8c699010641b0b3e00e47703a95b6ba6516d03e50",
+    "source_revision_date": "2026-12-01",
+    "subject_blocks": [
+      {
+        "start": "09:30",
+        "end": "12:30",
+        "topic": "溝通傳意課程",
+        "source_label": "溝通傳意課程 (Day 2/5)",
+        "source_cells": "B390:B401"
+      },
+      {
+        "start": "13:30",
+        "end": "17:30",
+        "topic": "溝通傳意課程",
+        "source_label": "溝通傳意課程 (Day 3/5)",
+        "source_cells": "B406:B421",
+        "printed_end": "17:15",
+        "end_time_pending": true,
+        "basis": "Prior explicit daily17:30 end retained provisionally; source A420/A421 duplicate17:00–17:15, intended final end unconfirmed."
+      }
+    ],
+    "previous_source": "2027 Jan-Jun_Booster Calendar_20261105.pdf (SHA256 67290eb87f5a3453edfe16501dde4fe489c6e9c6403386e2a0cd0e5c86560ccd), YMCA QAT7 row, day 19 of 22; tutor, hours and venue not stated; date hold added at Garett's request. Garett supplied the daily times on 2026-11-05: 09:30-12:30 and 13:30-17:30."
   },
   {
     "date": "2027-03-23",
     "status": "unconfirmed",
-    "text": "YMCA SEN / (QAT7) / 第20天；09:30-12:30 / 13:30-17:30；地點待確認",
+    "text": "YMCA SEN / (QAT7) / 第20天；09:30-12:30 溝通傳意課程 / 13:30-17:30 溝通傳意課程；地點待確認；暫留17:30，下課時間待確認（原表末兩列重複17:00-17:15）",
     "teacher": "待確認",
     "layer": "mine",
     "category": "ymca",
     "category_label": "YMCA SEN",
     "salary_excluded": true,
     "salary_exclusion_reason": "Not counted as confirmed salary; any estimate is maintained privately.",
-    "source": "2027 Jan-Jun_Booster Calendar_20261105.pdf (SHA256 67290eb87f5a3453edfe16501dde4fe489c6e9c6403386e2a0cd0e5c86560ccd), YMCA QAT7 row, day 20 of 22; tutor, hours and venue not stated; date hold added at Garett's request. Garett supplied the daily times on 2026-11-05: 09:30-12:30 and 13:30-17:30.",
+    "source": "[TENTATIVE] CT-QAT7 Calendar.xlsx, Full Calendar, C390:C401 and C406:C421; received2026-12-01. Same22YMCAbooster dates. Daily7h retained provisionally; Mar22/23 final row labels repeat17:00–17:15, intended end requires confirmation. Tentative; tutor assignment and venue not confirmed.",
     "salary_pending_reason": "薪酬為獨立暫定估算；任教安排及實際時薪待確認。",
     "teaching_blocks": [
       {
@@ -4258,19 +4624,43 @@
       }
     ],
     "provisional_teaching_hours": 7,
-    "provisional_salary_id": "QAT7-20270115"
+    "provisional_salary_id": "QAT7-20270115",
+    "end_time_pending": true,
+    "warning_label": "時間待核",
+    "source_sha256": "93de8e151b29125defd026e8c699010641b0b3e00e47703a95b6ba6516d03e50",
+    "source_revision_date": "2026-12-01",
+    "subject_blocks": [
+      {
+        "start": "09:30",
+        "end": "12:30",
+        "topic": "溝通傳意課程",
+        "source_label": "溝通傳意課程 (Day 3/5)",
+        "source_cells": "C390:C401"
+      },
+      {
+        "start": "13:30",
+        "end": "17:30",
+        "topic": "溝通傳意課程",
+        "source_label": "溝通傳意課程 (Day 4/5)",
+        "source_cells": "C406:C421",
+        "printed_end": "17:15",
+        "end_time_pending": true,
+        "basis": "Prior explicit daily17:30 end retained provisionally; source A420/A421 duplicate17:00–17:15, intended final end unconfirmed."
+      }
+    ],
+    "previous_source": "2027 Jan-Jun_Booster Calendar_20261105.pdf (SHA256 67290eb87f5a3453edfe16501dde4fe489c6e9c6403386e2a0cd0e5c86560ccd), YMCA QAT7 row, day 20 of 22; tutor, hours and venue not stated; date hold added at Garett's request. Garett supplied the daily times on 2026-11-05: 09:30-12:30 and 13:30-17:30."
   },
   {
     "date": "2027-03-30",
     "status": "unconfirmed",
-    "text": "YMCA SEN / (QAT7) / 第21天；09:30-12:30 / 13:30-17:30；地點待確認",
+    "text": "YMCA SEN / (QAT7) / 第21天；09:30-12:30 溝通傳意課程 / 13:30-17:30 溝通傳意課程；地點待確認",
     "teacher": "待確認",
     "layer": "mine",
     "category": "ymca",
     "category_label": "YMCA SEN",
     "salary_excluded": true,
     "salary_exclusion_reason": "Not counted as confirmed salary; any estimate is maintained privately.",
-    "source": "2027 Jan-Jun_Booster Calendar_20261105.pdf (SHA256 67290eb87f5a3453edfe16501dde4fe489c6e9c6403386e2a0cd0e5c86560ccd), YMCA QAT7 row, day 21 of 22; tutor, hours and venue not stated; date hold added at Garett's request. Garett supplied the daily times on 2026-11-05: 09:30-12:30 and 13:30-17:30.",
+    "source": "[TENTATIVE] CT-QAT7 Calendar.xlsx, Full Calendar, C428:C439 and C444:C459; received2026-12-01. Same22YMCAbooster dates. Daily7h retained provisionally; Mar22/23 final row labels repeat17:00–17:15, intended end requires confirmation. Tentative; tutor assignment and venue not confirmed.",
     "salary_pending_reason": "薪酬為獨立暫定估算；任教安排及實際時薪待確認。",
     "teaching_blocks": [
       {
@@ -4283,19 +4673,38 @@
       }
     ],
     "provisional_teaching_hours": 7,
-    "provisional_salary_id": "QAT7-20270115"
+    "provisional_salary_id": "QAT7-20270115",
+    "source_sha256": "93de8e151b29125defd026e8c699010641b0b3e00e47703a95b6ba6516d03e50",
+    "source_revision_date": "2026-12-01",
+    "subject_blocks": [
+      {
+        "start": "09:30",
+        "end": "12:30",
+        "topic": "溝通傳意課程",
+        "source_label": "溝通傳意課程 (Day 4/5)",
+        "source_cells": "C428:C439"
+      },
+      {
+        "start": "13:30",
+        "end": "17:30",
+        "topic": "溝通傳意課程",
+        "source_label": "溝通傳意課程 (Day 5/5)",
+        "source_cells": "C444:C459"
+      }
+    ],
+    "previous_source": "2027 Jan-Jun_Booster Calendar_20261105.pdf (SHA256 67290eb87f5a3453edfe16501dde4fe489c6e9c6403386e2a0cd0e5c86560ccd), YMCA QAT7 row, day 21 of 22; tutor, hours and venue not stated; date hold added at Garett's request. Garett supplied the daily times on 2026-11-05: 09:30-12:30 and 13:30-17:30."
   },
   {
     "date": "2027-03-31",
     "status": "unconfirmed",
-    "text": "YMCA SEN / (QAT7) / 第22天；09:30-12:30 / 13:30-17:30；地點待確認",
+    "text": "YMCA SEN / (QAT7) / 第22天；09:30-12:30 溝通傳意課程 / 13:30-17:30 溝通傳意課程；地點待確認",
     "teacher": "待確認",
     "layer": "mine",
     "category": "ymca",
     "category_label": "YMCA SEN",
     "salary_excluded": true,
     "salary_exclusion_reason": "Not counted as confirmed salary; any estimate is maintained privately.",
-    "source": "2027 Jan-Jun_Booster Calendar_20261105.pdf (SHA256 67290eb87f5a3453edfe16501dde4fe489c6e9c6403386e2a0cd0e5c86560ccd), YMCA QAT7 row, day 22 of 22; tutor, hours and venue not stated; date hold added at Garett's request. Garett supplied the daily times on 2026-11-05: 09:30-12:30 and 13:30-17:30.",
+    "source": "[TENTATIVE] CT-QAT7 Calendar.xlsx, Full Calendar, D428:D439 and D444:D459; received2026-12-01. Same22YMCAbooster dates. Daily7h retained provisionally; Mar22/23 final row labels repeat17:00–17:15, intended end requires confirmation. Tentative; tutor assignment and venue not confirmed.",
     "salary_pending_reason": "薪酬為獨立暫定估算；任教安排及實際時薪待確認。",
     "teaching_blocks": [
       {
@@ -4308,7 +4717,26 @@
       }
     ],
     "provisional_teaching_hours": 7,
-    "provisional_salary_id": "QAT7-20270115"
+    "provisional_salary_id": "QAT7-20270115",
+    "source_sha256": "93de8e151b29125defd026e8c699010641b0b3e00e47703a95b6ba6516d03e50",
+    "source_revision_date": "2026-12-01",
+    "subject_blocks": [
+      {
+        "start": "09:30",
+        "end": "12:30",
+        "topic": "溝通傳意課程",
+        "source_label": "溝通傳意課程 (Day 5/5)",
+        "source_cells": "D428:D439"
+      },
+      {
+        "start": "13:30",
+        "end": "17:30",
+        "topic": "溝通傳意課程",
+        "source_label": "溝通傳意課程 (Day 5/5)",
+        "source_cells": "D444:D459"
+      }
+    ],
+    "previous_source": "2027 Jan-Jun_Booster Calendar_20261105.pdf (SHA256 67290eb87f5a3453edfe16501dde4fe489c6e9c6403386e2a0cd0e5c86560ccd), YMCA QAT7 row, day 22 of 22; tutor, hours and venue not stated; date hold added at Garett's request. Garett supplied the daily times on 2026-11-05: 09:30-12:30 and 13:30-17:30."
   },
   {
     "date": "2027-01-14",
