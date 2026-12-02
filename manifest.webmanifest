@@ -3,7 +3,7 @@
   "name": "Garett's ERB",
   "short_name": "Garett's ERB",
   "description": "Garett's ERB teaching timetable",
-  "start_url": "./?v=redtext1&build=v49-qat7-separate-slots-20261201",
+  "start_url": "./?v=redtext1&build=v50-lt-jason-20261202",
   "scope": "./",
   "display": "standalone",
   "background_color": "#eef1f6",

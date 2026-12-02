@@ -1,4 +1,4 @@
-const BUILD_ID = 'v49-qat7-separate-slots-20261201';
+const BUILD_ID = 'v50-lt-jason-20261202';
 
 self.addEventListener('install', event => {
   self.skipWaiting();

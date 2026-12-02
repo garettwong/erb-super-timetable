@@ -9,17 +9,17 @@
   "class_spans": 32,
   "first_lesson_markers": 30,
   "first_personal_lesson_markers": 30,
-  "comparison_baseline": "versions/2026-12-01-V48",
-  "comparison_label": "V49",
-  "changed_in_version": 0,
+  "comparison_baseline": "versions/2026-12-01-V49",
+  "comparison_label": "V50",
+  "changed_in_version": 2,
   "counts": {
     "confirmed": 381,
     "unconfirmed": 49,
     "note": 7
   },
   "layers": {
-    "mine": 237,
-    "class": 197,
+    "mine": 236,
+    "class": 198,
     "other": 3
   },
   "categories": {
@@ -99,5 +99,15 @@
     "afternoon_boxes": 22,
     "night_boxes": 0,
     "source_records_unchanged": true
+  },
+  "lt_january2027_revision": {
+    "received": "2026-12-02",
+    "source_sha256": "30dc89ae0767078169281ff35acfe23aa37bd4a21225e12c4831133f13c3598e",
+    "garett_lessons": 5,
+    "garett_hours": 15,
+    "jason_lessons": 1,
+    "full_class_lessons": 6,
+    "full_class_hours": 18,
+    "resolved_qat7_conflict": "2027-01-15"
   }
 }
