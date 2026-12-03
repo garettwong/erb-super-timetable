@@ -9,12 +9,12 @@
   "class_spans": 33,
   "first_lesson_markers": 31,
   "first_personal_lesson_markers": 31,
-  "comparison_baseline": "versions/2026-12-02-V50",
-  "comparison_label": "V51",
+  "comparison_baseline": "versions/2026-12-03-V51",
+  "comparison_label": "V52",
   "changed_in_version": 13,
   "counts": {
-    "confirmed": 381,
-    "unconfirmed": 62,
+    "confirmed": 394,
+    "unconfirmed": 49,
     "note": 7
   },
   "layers": {
@@ -114,7 +114,8 @@
     "sessions": 13,
     "hours": 39,
     "days": 11,
-    "status": "unconfirmed",
-    "exact_times": "pending"
+    "status": "confirmed",
+    "exact_times": "pending",
+    "confirmed_on": "2026-12-03"
   }
 }
