@@ -338,5 +338,18 @@
     "raw_events_note": "January2027 cohort is held in confirmed class_context, not legacy workbook events.json. Explicit named assignments verified against final source.",
     "previous_class_code": "CW",
     "source_revision_date": "2026-11-25"
+  },
+  {
+    "group": "g44",
+    "label": "Stanley Prison · 赤柱 · JAN 2027",
+    "course_code": "",
+    "course_name": "赤柱監獄課程（名稱待確認）",
+    "provider": "基督教勵行會",
+    "full_course_start": "2027-01-20",
+    "full_course_end": "2027-02-11",
+    "full_lesson_entries": 13,
+    "official_course_hours": 39,
+    "official_source": "Garett:13AM/PMsessions,3hours each; tentative reservation, exacttimespending.",
+    "course_code_pending": true
   }
 ]

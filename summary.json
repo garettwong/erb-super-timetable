@@ -4,28 +4,28 @@
   "override_revision": "V20af",
   "override_confirmation": "Recovered the 2026-08-31 HK239HG CW10 Lesson 3 note from Garett's preserved Chrome timetable and restored it to the central service. No lesson date, time, teacher, ownership, room, duration, or salary row changed.",
   "events": 135,
-  "display_events": 437,
-  "context_events": 302,
-  "class_spans": 32,
-  "first_lesson_markers": 30,
-  "first_personal_lesson_markers": 30,
-  "comparison_baseline": "versions/2026-12-01-V49",
-  "comparison_label": "V50",
-  "changed_in_version": 2,
+  "display_events": 450,
+  "context_events": 315,
+  "class_spans": 33,
+  "first_lesson_markers": 31,
+  "first_personal_lesson_markers": 31,
+  "comparison_baseline": "versions/2026-12-02-V50",
+  "comparison_label": "V51",
+  "changed_in_version": 13,
   "counts": {
     "confirmed": 381,
-    "unconfirmed": 49,
+    "unconfirmed": 62,
     "note": 7
   },
   "layers": {
-    "mine": 236,
+    "mine": 249,
     "class": 198,
     "other": 3
   },
   "categories": {
     "YMCA SEN": 39,
     "School": 1,
-    "勵行 / ERB": 298,
+    "勵行 / ERB": 311,
     "Holiday": 6,
     "Mike Sir": 6,
     "DGS / UE": 2,
@@ -109,5 +109,12 @@
     "full_class_lessons": 6,
     "full_class_hours": 18,
     "resolved_qat7_conflict": "2027-01-15"
+  },
+  "stanley_revision": {
+    "sessions": 13,
+    "hours": 39,
+    "days": 11,
+    "status": "unconfirmed",
+    "exact_times": "pending"
   }
 }
