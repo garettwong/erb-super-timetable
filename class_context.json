@@ -3702,8 +3702,8 @@
   },
   {
     "date": "2026-12-14",
-    "status": "unconfirmed",
-    "text": "循道衞理中心 (Garett) / AI Agent 私人課程 / Class PRIVATE-AI-AGENT-20261214 / 18:30-21:30 - L1 [暫定；Garett已回覆可任教；地點及課室待確認]",
+    "status": "confirmed",
+    "text": "循道衞理中心 (Garett) / AI Agent 私人課程 / Class PRIVATE-AI-AGENT-20261214 / 18:30-21:30 - L1 [已確認任教；地點及課室待確認]",
     "teacher": "Garett",
     "layer": "mine",
     "category": "private",
@@ -3714,13 +3714,18 @@
     "teaching_room": "待確認",
     "room_source": "No room specified in Calvin WhatsApp",
     "venue": "地點及課室待確認",
-    "assignment_status": "availability_accepted_dates_tentative",
-    "source": "Calvin WhatsApp 2026-11-03 20:20: tentative 14/12,16/12,21/12,23/12 6:30-9:30pm; Garett 20:28 All ok. Screenshot SHA256 59d88db716eca3d82872cd665f11b1f6e887cb2383aa7237e4403ed4d43a6262."
+    "assignment_status": "confirmed",
+    "source": "Calvin WhatsApp 2026-11-03 20:20: tentative 14/12,16/12,21/12,23/12 6:30-9:30pm; Garett 20:28 All ok. Screenshot SHA256 59d88db716eca3d82872cd665f11b1f6e887cb2383aa7237e4403ed4d43a6262.",
+    "assignment_confirmation_date": "2026-12-04",
+    "confirmation_source": "Direct user confirmation 2026-12-04: SEN, prison and AI Agent courses all confirmed.",
+    "salary_calculation": "confirmed_course_rate",
+    "confirmed_salary_id": "PRIVATE-AI-AGENT-20261214",
+    "official_teaching_hours": 3
   },
   {
     "date": "2026-12-16",
-    "status": "unconfirmed",
-    "text": "循道衞理中心 (Garett) / AI Agent 私人課程 / Class PRIVATE-AI-AGENT-20261214 / 18:30-21:30 - L2 [暫定；Garett已回覆可任教；地點及課室待確認]",
+    "status": "confirmed",
+    "text": "循道衞理中心 (Garett) / AI Agent 私人課程 / Class PRIVATE-AI-AGENT-20261214 / 18:30-21:30 - L2 [已確認任教；地點及課室待確認]",
     "teacher": "Garett",
     "layer": "mine",
     "category": "private",
@@ -3731,13 +3736,18 @@
     "teaching_room": "待確認",
     "room_source": "No room specified in Calvin WhatsApp",
     "venue": "地點及課室待確認",
-    "assignment_status": "availability_accepted_dates_tentative",
-    "source": "Calvin WhatsApp 2026-11-03 20:20: tentative 14/12,16/12,21/12,23/12 6:30-9:30pm; Garett 20:28 All ok. Screenshot SHA256 59d88db716eca3d82872cd665f11b1f6e887cb2383aa7237e4403ed4d43a6262."
+    "assignment_status": "confirmed",
+    "source": "Calvin WhatsApp 2026-11-03 20:20: tentative 14/12,16/12,21/12,23/12 6:30-9:30pm; Garett 20:28 All ok. Screenshot SHA256 59d88db716eca3d82872cd665f11b1f6e887cb2383aa7237e4403ed4d43a6262.",
+    "assignment_confirmation_date": "2026-12-04",
+    "confirmation_source": "Direct user confirmation 2026-12-04: SEN, prison and AI Agent courses all confirmed.",
+    "salary_calculation": "confirmed_course_rate",
+    "confirmed_salary_id": "PRIVATE-AI-AGENT-20261214",
+    "official_teaching_hours": 3
   },
   {
     "date": "2026-12-21",
-    "status": "unconfirmed",
-    "text": "循道衞理中心 (Garett) / AI Agent 私人課程 / Class PRIVATE-AI-AGENT-20261214 / 18:30-21:30 - L3 [暫定；Garett已回覆可任教；地點及課室待確認]",
+    "status": "confirmed",
+    "text": "循道衞理中心 (Garett) / AI Agent 私人課程 / Class PRIVATE-AI-AGENT-20261214 / 18:30-21:30 - L3 [已確認任教；地點及課室待確認]",
     "teacher": "Garett",
     "layer": "mine",
     "category": "private",
@@ -3748,13 +3758,18 @@
     "teaching_room": "待確認",
     "room_source": "No room specified in Calvin WhatsApp",
     "venue": "地點及課室待確認",
-    "assignment_status": "availability_accepted_dates_tentative",
-    "source": "Calvin WhatsApp 2026-11-03 20:20: tentative 14/12,16/12,21/12,23/12 6:30-9:30pm; Garett 20:28 All ok. Screenshot SHA256 59d88db716eca3d82872cd665f11b1f6e887cb2383aa7237e4403ed4d43a6262."
+    "assignment_status": "confirmed",
+    "source": "Calvin WhatsApp 2026-11-03 20:20: tentative 14/12,16/12,21/12,23/12 6:30-9:30pm; Garett 20:28 All ok. Screenshot SHA256 59d88db716eca3d82872cd665f11b1f6e887cb2383aa7237e4403ed4d43a6262.",
+    "assignment_confirmation_date": "2026-12-04",
+    "confirmation_source": "Direct user confirmation 2026-12-04: SEN, prison and AI Agent courses all confirmed.",
+    "salary_calculation": "confirmed_course_rate",
+    "confirmed_salary_id": "PRIVATE-AI-AGENT-20261214",
+    "official_teaching_hours": 3
   },
   {
     "date": "2026-12-23",
-    "status": "unconfirmed",
-    "text": "循道衞理中心 (Garett) / AI Agent 私人課程 / Class PRIVATE-AI-AGENT-20261214 / 18:30-21:30 - L4 [暫定；Garett已回覆可任教；地點及課室待確認]",
+    "status": "confirmed",
+    "text": "循道衞理中心 (Garett) / AI Agent 私人課程 / Class PRIVATE-AI-AGENT-20261214 / 18:30-21:30 - L4 [已確認任教；地點及課室待確認]",
     "teacher": "Garett",
     "layer": "mine",
     "category": "private",
@@ -3765,21 +3780,23 @@
     "teaching_room": "待確認",
     "room_source": "No room specified in Calvin WhatsApp",
     "venue": "地點及課室待確認",
-    "assignment_status": "availability_accepted_dates_tentative",
-    "source": "Calvin WhatsApp 2026-11-03 20:20: tentative 14/12,16/12,21/12,23/12 6:30-9:30pm; Garett 20:28 All ok. Screenshot SHA256 59d88db716eca3d82872cd665f11b1f6e887cb2383aa7237e4403ed4d43a6262."
+    "assignment_status": "confirmed",
+    "source": "Calvin WhatsApp 2026-11-03 20:20: tentative 14/12,16/12,21/12,23/12 6:30-9:30pm; Garett 20:28 All ok. Screenshot SHA256 59d88db716eca3d82872cd665f11b1f6e887cb2383aa7237e4403ed4d43a6262.",
+    "assignment_confirmation_date": "2026-12-04",
+    "confirmation_source": "Direct user confirmation 2026-12-04: SEN, prison and AI Agent courses all confirmed.",
+    "salary_calculation": "confirmed_course_rate",
+    "confirmed_salary_id": "PRIVATE-AI-AGENT-20261214",
+    "official_teaching_hours": 3
   },
   {
     "date": "2027-01-15",
-    "status": "unconfirmed",
+    "status": "confirmed",
     "text": "YMCA SEN / (QAT7) / 第1天；09:30-12:30 營商環境課程 / 13:30-17:30 營商環境課程；地點待確認",
-    "teacher": "待確認",
+    "teacher": "Garett",
     "layer": "mine",
     "category": "ymca",
     "category_label": "YMCA SEN",
-    "salary_excluded": true,
-    "salary_exclusion_reason": "Not counted as confirmed salary; any estimate is maintained privately.",
     "source": "[TENTATIVE] CT-QAT7 Calendar.xlsx, Full Calendar, F10:F21 and F26:F41; received2026-12-01. Same22YMCAbooster dates. Daily7h retained provisionally; Mar22/23 final row labels repeat17:00–17:15, intended end requires confirmation. Tentative; tutor assignment and venue not confirmed.",
-    "salary_pending_reason": "薪酬為獨立暫定估算；任教安排及實際時薪待確認。",
     "teaching_blocks": [
       {
         "start": "09:30",
@@ -3811,20 +3828,23 @@
       }
     ],
     "previous_source": "2027 Jan-Jun_Booster Calendar_20261105.pdf (SHA256 67290eb87f5a3453edfe16501dde4fe489c6e9c6403386e2a0cd0e5c86560ccd), YMCA QAT7 row, day 1 of 22; tutor, hours and venue not stated; date hold added at Garett's request. Garett supplied the daily times on 2026-11-05: 09:30-12:30 and 13:30-17:30.",
-    "conflict_resolution": "2026-12-02 LT revised timetable names Ho Siu Hei Jason for January15; no overlapping Garett assignment remains."
+    "conflict_resolution": "2026-12-02 LT revised timetable names Ho Siu Hei Jason for January15; no overlapping Garett assignment remains.",
+    "assignment_status": "confirmed",
+    "assignment_confirmation_date": "2026-12-04",
+    "confirmation_source": "Direct user confirmation 2026-12-04: SEN, prison and AI Agent courses all confirmed.",
+    "salary_calculation": "confirmed_course_rate",
+    "confirmed_salary_id": "QAT7-20270115",
+    "official_teaching_hours": 7.0
   },
   {
     "date": "2027-01-18",
-    "status": "unconfirmed",
+    "status": "confirmed",
     "text": "YMCA SEN / (QAT7) / 第2天；09:30-12:30 營商環境課程 / 13:30-17:30 營商環境課程；地點待確認",
-    "teacher": "待確認",
+    "teacher": "Garett",
     "layer": "mine",
     "category": "ymca",
     "category_label": "YMCA SEN",
-    "salary_excluded": true,
-    "salary_exclusion_reason": "Not counted as confirmed salary; any estimate is maintained privately.",
     "source": "[TENTATIVE] CT-QAT7 Calendar.xlsx, Full Calendar, B48:B59 and B64:B79; received2026-12-01. Same22YMCAbooster dates. Daily7h retained provisionally; Mar22/23 final row labels repeat17:00–17:15, intended end requires confirmation. Tentative; tutor assignment and venue not confirmed.",
-    "salary_pending_reason": "薪酬為獨立暫定估算；任教安排及實際時薪待確認。",
     "teaching_blocks": [
       {
         "start": "09:30",
@@ -3855,20 +3875,23 @@
         "source_cells": "B64:B79"
       }
     ],
-    "previous_source": "2027 Jan-Jun_Booster Calendar_20261105.pdf (SHA256 67290eb87f5a3453edfe16501dde4fe489c6e9c6403386e2a0cd0e5c86560ccd), YMCA QAT7 row, day 2 of 22; tutor, hours and venue not stated; date hold added at Garett's request. Garett supplied the daily times on 2026-11-05: 09:30-12:30 and 13:30-17:30."
+    "previous_source": "2027 Jan-Jun_Booster Calendar_20261105.pdf (SHA256 67290eb87f5a3453edfe16501dde4fe489c6e9c6403386e2a0cd0e5c86560ccd), YMCA QAT7 row, day 2 of 22; tutor, hours and venue not stated; date hold added at Garett's request. Garett supplied the daily times on 2026-11-05: 09:30-12:30 and 13:30-17:30.",
+    "assignment_status": "confirmed",
+    "assignment_confirmation_date": "2026-12-04",
+    "confirmation_source": "Direct user confirmation 2026-12-04: SEN, prison and AI Agent courses all confirmed.",
+    "salary_calculation": "confirmed_course_rate",
+    "confirmed_salary_id": "QAT7-20270115",
+    "official_teaching_hours": 7.0
   },
   {
     "date": "2027-01-22",
-    "status": "unconfirmed",
+    "status": "confirmed",
     "text": "YMCA SEN / (QAT7) / 第3天；09:30-12:30 辦公室軟件學習課程 / 13:30-17:30 辦公室軟件學習課程；地點待確認",
-    "teacher": "待確認",
+    "teacher": "Garett",
     "layer": "mine",
     "category": "ymca",
     "category_label": "YMCA SEN",
-    "salary_excluded": true,
-    "salary_exclusion_reason": "Not counted as confirmed salary; any estimate is maintained privately.",
     "source": "[TENTATIVE] CT-QAT7 Calendar.xlsx, Full Calendar, F48:F59 and F64:F79; received2026-12-01. Same22YMCAbooster dates. Daily7h retained provisionally; Mar22/23 final row labels repeat17:00–17:15, intended end requires confirmation. Tentative; tutor assignment and venue not confirmed.",
-    "salary_pending_reason": "薪酬為獨立暫定估算；任教安排及實際時薪待確認。",
     "teaching_blocks": [
       {
         "start": "09:30",
@@ -3899,20 +3922,23 @@
         "source_cells": "F64:F79"
       }
     ],
-    "previous_source": "2027 Jan-Jun_Booster Calendar_20261105.pdf (SHA256 67290eb87f5a3453edfe16501dde4fe489c6e9c6403386e2a0cd0e5c86560ccd), YMCA QAT7 row, day 3 of 22; tutor, hours and venue not stated; date hold added at Garett's request. Garett supplied the daily times on 2026-11-05: 09:30-12:30 and 13:30-17:30."
+    "previous_source": "2027 Jan-Jun_Booster Calendar_20261105.pdf (SHA256 67290eb87f5a3453edfe16501dde4fe489c6e9c6403386e2a0cd0e5c86560ccd), YMCA QAT7 row, day 3 of 22; tutor, hours and venue not stated; date hold added at Garett's request. Garett supplied the daily times on 2026-11-05: 09:30-12:30 and 13:30-17:30.",
+    "assignment_status": "confirmed",
+    "assignment_confirmation_date": "2026-12-04",
+    "confirmation_source": "Direct user confirmation 2026-12-04: SEN, prison and AI Agent courses all confirmed.",
+    "salary_calculation": "confirmed_course_rate",
+    "confirmed_salary_id": "QAT7-20270115",
+    "official_teaching_hours": 7.0
   },
   {
     "date": "2027-01-25",
-    "status": "unconfirmed",
+    "status": "confirmed",
     "text": "YMCA SEN / (QAT7) / 第4天；09:30-12:30 辦公室軟件學習課程 / 13:30-17:30 辦公室軟件學習課程；地點待確認",
-    "teacher": "待確認",
+    "teacher": "Garett",
     "layer": "mine",
     "category": "ymca",
     "category_label": "YMCA SEN",
-    "salary_excluded": true,
-    "salary_exclusion_reason": "Not counted as confirmed salary; any estimate is maintained privately.",
     "source": "[TENTATIVE] CT-QAT7 Calendar.xlsx, Full Calendar, B86:B97 and B102:B117; received2026-12-01. Same22YMCAbooster dates. Daily7h retained provisionally; Mar22/23 final row labels repeat17:00–17:15, intended end requires confirmation. Tentative; tutor assignment and venue not confirmed.",
-    "salary_pending_reason": "薪酬為獨立暫定估算；任教安排及實際時薪待確認。",
     "teaching_blocks": [
       {
         "start": "09:30",
@@ -3943,20 +3969,23 @@
         "source_cells": "B102:B117"
       }
     ],
-    "previous_source": "2027 Jan-Jun_Booster Calendar_20261105.pdf (SHA256 67290eb87f5a3453edfe16501dde4fe489c6e9c6403386e2a0cd0e5c86560ccd), YMCA QAT7 row, day 4 of 22; tutor, hours and venue not stated; date hold added at Garett's request. Garett supplied the daily times on 2026-11-05: 09:30-12:30 and 13:30-17:30."
+    "previous_source": "2027 Jan-Jun_Booster Calendar_20261105.pdf (SHA256 67290eb87f5a3453edfe16501dde4fe489c6e9c6403386e2a0cd0e5c86560ccd), YMCA QAT7 row, day 4 of 22; tutor, hours and venue not stated; date hold added at Garett's request. Garett supplied the daily times on 2026-11-05: 09:30-12:30 and 13:30-17:30.",
+    "assignment_status": "confirmed",
+    "assignment_confirmation_date": "2026-12-04",
+    "confirmation_source": "Direct user confirmation 2026-12-04: SEN, prison and AI Agent courses all confirmed.",
+    "salary_calculation": "confirmed_course_rate",
+    "confirmed_salary_id": "QAT7-20270115",
+    "official_teaching_hours": 7.0
   },
   {
     "date": "2027-01-29",
-    "status": "unconfirmed",
+    "status": "confirmed",
     "text": "YMCA SEN / (QAT7) / 第5天；09:30-12:30 辦公室軟件學習課程 / 13:30-17:30 辦公室軟件學習課程；地點待確認",
-    "teacher": "待確認",
+    "teacher": "Garett",
     "layer": "mine",
     "category": "ymca",
     "category_label": "YMCA SEN",
-    "salary_excluded": true,
-    "salary_exclusion_reason": "Not counted as confirmed salary; any estimate is maintained privately.",
     "source": "[TENTATIVE] CT-QAT7 Calendar.xlsx, Full Calendar, F86:F97 and F102:F117; received2026-12-01. Same22YMCAbooster dates. Daily7h retained provisionally; Mar22/23 final row labels repeat17:00–17:15, intended end requires confirmation. Tentative; tutor assignment and venue not confirmed.",
-    "salary_pending_reason": "薪酬為獨立暫定估算；任教安排及實際時薪待確認。",
     "teaching_blocks": [
       {
         "start": "09:30",
@@ -3987,20 +4016,23 @@
         "source_cells": "F102:F117"
       }
     ],
-    "previous_source": "2027 Jan-Jun_Booster Calendar_20261105.pdf (SHA256 67290eb87f5a3453edfe16501dde4fe489c6e9c6403386e2a0cd0e5c86560ccd), YMCA QAT7 row, day 5 of 22; tutor, hours and venue not stated; date hold added at Garett's request. Garett supplied the daily times on 2026-11-05: 09:30-12:30 and 13:30-17:30."
+    "previous_source": "2027 Jan-Jun_Booster Calendar_20261105.pdf (SHA256 67290eb87f5a3453edfe16501dde4fe489c6e9c6403386e2a0cd0e5c86560ccd), YMCA QAT7 row, day 5 of 22; tutor, hours and venue not stated; date hold added at Garett's request. Garett supplied the daily times on 2026-11-05: 09:30-12:30 and 13:30-17:30.",
+    "assignment_status": "confirmed",
+    "assignment_confirmation_date": "2026-12-04",
+    "confirmation_source": "Direct user confirmation 2026-12-04: SEN, prison and AI Agent courses all confirmed.",
+    "salary_calculation": "confirmed_course_rate",
+    "confirmed_salary_id": "QAT7-20270115",
+    "official_teaching_hours": 7.0
   },
   {
     "date": "2027-02-01",
-    "status": "unconfirmed",
+    "status": "confirmed",
     "text": "YMCA SEN / (QAT7) / 第6天；09:30-12:30 辦公室軟件學習課程 / 13:30-17:30 辦公室軟件學習課程；地點待確認",
-    "teacher": "待確認",
+    "teacher": "Garett",
     "layer": "mine",
     "category": "ymca",
     "category_label": "YMCA SEN",
-    "salary_excluded": true,
-    "salary_exclusion_reason": "Not counted as confirmed salary; any estimate is maintained privately.",
     "source": "[TENTATIVE] CT-QAT7 Calendar.xlsx, Full Calendar, B124:B135 and B140:B155; received2026-12-01. Same22YMCAbooster dates. Daily7h retained provisionally; Mar22/23 final row labels repeat17:00–17:15, intended end requires confirmation. Tentative; tutor assignment and venue not confirmed.",
-    "salary_pending_reason": "薪酬為獨立暫定估算；任教安排及實際時薪待確認。",
     "teaching_blocks": [
       {
         "start": "09:30",
@@ -4031,20 +4063,23 @@
         "source_cells": "B140:B155"
       }
     ],
-    "previous_source": "2027 Jan-Jun_Booster Calendar_20261105.pdf (SHA256 67290eb87f5a3453edfe16501dde4fe489c6e9c6403386e2a0cd0e5c86560ccd), YMCA QAT7 row, day 6 of 22; tutor, hours and venue not stated; date hold added at Garett's request. Garett supplied the daily times on 2026-11-05: 09:30-12:30 and 13:30-17:30."
+    "previous_source": "2027 Jan-Jun_Booster Calendar_20261105.pdf (SHA256 67290eb87f5a3453edfe16501dde4fe489c6e9c6403386e2a0cd0e5c86560ccd), YMCA QAT7 row, day 6 of 22; tutor, hours and venue not stated; date hold added at Garett's request. Garett supplied the daily times on 2026-11-05: 09:30-12:30 and 13:30-17:30.",
+    "assignment_status": "confirmed",
+    "assignment_confirmation_date": "2026-12-04",
+    "confirmation_source": "Direct user confirmation 2026-12-04: SEN, prison and AI Agent courses all confirmed.",
+    "salary_calculation": "confirmed_course_rate",
+    "confirmed_salary_id": "QAT7-20270115",
+    "official_teaching_hours": 7.0
   },
   {
     "date": "2027-02-05",
-    "status": "unconfirmed",
+    "status": "confirmed",
     "text": "YMCA SEN / (QAT7) / 第7天；09:30-12:30 辦公室軟件學習課程 / 13:30-17:30 辦公室軟件學習課程；地點待確認",
-    "teacher": "待確認",
+    "teacher": "Garett",
     "layer": "mine",
     "category": "ymca",
     "category_label": "YMCA SEN",
-    "salary_excluded": true,
-    "salary_exclusion_reason": "Not counted as confirmed salary; any estimate is maintained privately.",
     "source": "[TENTATIVE] CT-QAT7 Calendar.xlsx, Full Calendar, F124:F135 and F140:F155; received2026-12-01. Same22YMCAbooster dates. Daily7h retained provisionally; Mar22/23 final row labels repeat17:00–17:15, intended end requires confirmation. Tentative; tutor assignment and venue not confirmed.",
-    "salary_pending_reason": "薪酬為獨立暫定估算；任教安排及實際時薪待確認。",
     "teaching_blocks": [
       {
         "start": "09:30",
@@ -4075,20 +4110,23 @@
         "source_cells": "F140:F155"
       }
     ],
-    "previous_source": "2027 Jan-Jun_Booster Calendar_20261105.pdf (SHA256 67290eb87f5a3453edfe16501dde4fe489c6e9c6403386e2a0cd0e5c86560ccd), YMCA QAT7 row, day 7 of 22; tutor, hours and venue not stated; date hold added at Garett's request. Garett supplied the daily times on 2026-11-05: 09:30-12:30 and 13:30-17:30."
+    "previous_source": "2027 Jan-Jun_Booster Calendar_20261105.pdf (SHA256 67290eb87f5a3453edfe16501dde4fe489c6e9c6403386e2a0cd0e5c86560ccd), YMCA QAT7 row, day 7 of 22; tutor, hours and venue not stated; date hold added at Garett's request. Garett supplied the daily times on 2026-11-05: 09:30-12:30 and 13:30-17:30.",
+    "assignment_status": "confirmed",
+    "assignment_confirmation_date": "2026-12-04",
+    "confirmation_source": "Direct user confirmation 2026-12-04: SEN, prison and AI Agent courses all confirmed.",
+    "salary_calculation": "confirmed_course_rate",
+    "confirmed_salary_id": "QAT7-20270115",
+    "official_teaching_hours": 7.0
   },
   {
     "date": "2027-02-12",
-    "status": "unconfirmed",
+    "status": "confirmed",
     "text": "YMCA SEN / (QAT7) / 第8天；09:30-12:30 辦公室軟件學習課程 / 13:30-17:30 辦公室軟件學習課程；地點待確認",
-    "teacher": "待確認",
+    "teacher": "Garett",
     "layer": "mine",
     "category": "ymca",
     "category_label": "YMCA SEN",
-    "salary_excluded": true,
-    "salary_exclusion_reason": "Not counted as confirmed salary; any estimate is maintained privately.",
     "source": "[TENTATIVE] CT-QAT7 Calendar.xlsx, Full Calendar, F162:F173 and F178:F193; received2026-12-01. Same22YMCAbooster dates. Daily7h retained provisionally; Mar22/23 final row labels repeat17:00–17:15, intended end requires confirmation. Tentative; tutor assignment and venue not confirmed.",
-    "salary_pending_reason": "薪酬為獨立暫定估算；任教安排及實際時薪待確認。",
     "teaching_blocks": [
       {
         "start": "09:30",
@@ -4119,20 +4157,23 @@
         "source_cells": "F178:F193"
       }
     ],
-    "previous_source": "2027 Jan-Jun_Booster Calendar_20261105.pdf (SHA256 67290eb87f5a3453edfe16501dde4fe489c6e9c6403386e2a0cd0e5c86560ccd), YMCA QAT7 row, day 8 of 22; tutor, hours and venue not stated; date hold added at Garett's request. Garett supplied the daily times on 2026-11-05: 09:30-12:30 and 13:30-17:30."
+    "previous_source": "2027 Jan-Jun_Booster Calendar_20261105.pdf (SHA256 67290eb87f5a3453edfe16501dde4fe489c6e9c6403386e2a0cd0e5c86560ccd), YMCA QAT7 row, day 8 of 22; tutor, hours and venue not stated; date hold added at Garett's request. Garett supplied the daily times on 2026-11-05: 09:30-12:30 and 13:30-17:30.",
+    "assignment_status": "confirmed",
+    "assignment_confirmation_date": "2026-12-04",
+    "confirmation_source": "Direct user confirmation 2026-12-04: SEN, prison and AI Agent courses all confirmed.",
+    "salary_calculation": "confirmed_course_rate",
+    "confirmed_salary_id": "QAT7-20270115",
+    "official_teaching_hours": 7.0
   },
   {
     "date": "2027-02-15",
-    "status": "unconfirmed",
+    "status": "confirmed",
     "text": "YMCA SEN / (QAT7) / 第9天；09:30-12:30 辦公室軟件學習課程 / 13:30-17:30 辦公室軟件學習課程；地點待確認",
-    "teacher": "待確認",
+    "teacher": "Garett",
     "layer": "mine",
     "category": "ymca",
     "category_label": "YMCA SEN",
-    "salary_excluded": true,
-    "salary_exclusion_reason": "Not counted as confirmed salary; any estimate is maintained privately.",
     "source": "[TENTATIVE] CT-QAT7 Calendar.xlsx, Full Calendar, B200:B211 and B216:B231; received2026-12-01. Same22YMCAbooster dates. Daily7h retained provisionally; Mar22/23 final row labels repeat17:00–17:15, intended end requires confirmation. Tentative; tutor assignment and venue not confirmed.",
-    "salary_pending_reason": "薪酬為獨立暫定估算；任教安排及實際時薪待確認。",
     "teaching_blocks": [
       {
         "start": "09:30",
@@ -4163,20 +4204,23 @@
         "source_cells": "B216:B231"
       }
     ],
-    "previous_source": "2027 Jan-Jun_Booster Calendar_20261105.pdf (SHA256 67290eb87f5a3453edfe16501dde4fe489c6e9c6403386e2a0cd0e5c86560ccd), YMCA QAT7 row, day 9 of 22; tutor, hours and venue not stated; date hold added at Garett's request. Garett supplied the daily times on 2026-11-05: 09:30-12:30 and 13:30-17:30."
+    "previous_source": "2027 Jan-Jun_Booster Calendar_20261105.pdf (SHA256 67290eb87f5a3453edfe16501dde4fe489c6e9c6403386e2a0cd0e5c86560ccd), YMCA QAT7 row, day 9 of 22; tutor, hours and venue not stated; date hold added at Garett's request. Garett supplied the daily times on 2026-11-05: 09:30-12:30 and 13:30-17:30.",
+    "assignment_status": "confirmed",
+    "assignment_confirmation_date": "2026-12-04",
+    "confirmation_source": "Direct user confirmation 2026-12-04: SEN, prison and AI Agent courses all confirmed.",
+    "salary_calculation": "confirmed_course_rate",
+    "confirmed_salary_id": "QAT7-20270115",
+    "official_teaching_hours": 7.0
   },
   {
     "date": "2027-02-19",
-    "status": "unconfirmed",
+    "status": "confirmed",
     "text": "YMCA SEN / (QAT7) / 第10天；09:30-12:30 辦公室軟件學習課程 / 13:30-17:30 辦公室軟件學習課程；地點待確認",
-    "teacher": "待確認",
+    "teacher": "Garett",
     "layer": "mine",
     "category": "ymca",
     "category_label": "YMCA SEN",
-    "salary_excluded": true,
-    "salary_exclusion_reason": "Not counted as confirmed salary; any estimate is maintained privately.",
     "source": "[TENTATIVE] CT-QAT7 Calendar.xlsx, Full Calendar, F200:F211 and F216:F231; received2026-12-01. Same22YMCAbooster dates. Daily7h retained provisionally; Mar22/23 final row labels repeat17:00–17:15, intended end requires confirmation. Tentative; tutor assignment and venue not confirmed.",
-    "salary_pending_reason": "薪酬為獨立暫定估算；任教安排及實際時薪待確認。",
     "teaching_blocks": [
       {
         "start": "09:30",
@@ -4207,20 +4251,23 @@
         "source_cells": "F216:F231"
       }
     ],
-    "previous_source": "2027 Jan-Jun_Booster Calendar_20261105.pdf (SHA256 67290eb87f5a3453edfe16501dde4fe489c6e9c6403386e2a0cd0e5c86560ccd), YMCA QAT7 row, day 10 of 22; tutor, hours and venue not stated; date hold added at Garett's request. Garett supplied the daily times on 2026-11-05: 09:30-12:30 and 13:30-17:30."
+    "previous_source": "2027 Jan-Jun_Booster Calendar_20261105.pdf (SHA256 67290eb87f5a3453edfe16501dde4fe489c6e9c6403386e2a0cd0e5c86560ccd), YMCA QAT7 row, day 10 of 22; tutor, hours and venue not stated; date hold added at Garett's request. Garett supplied the daily times on 2026-11-05: 09:30-12:30 and 13:30-17:30.",
+    "assignment_status": "confirmed",
+    "assignment_confirmation_date": "2026-12-04",
+    "confirmation_source": "Direct user confirmation 2026-12-04: SEN, prison and AI Agent courses all confirmed.",
+    "salary_calculation": "confirmed_course_rate",
+    "confirmed_salary_id": "QAT7-20270115",
+    "official_teaching_hours": 7.0
   },
   {
     "date": "2027-02-22",
-    "status": "unconfirmed",
+    "status": "confirmed",
     "text": "YMCA SEN / (QAT7) / 第11天；09:30-12:30 辦公室軟件學習課程 / 13:30-17:30 商業溝通技巧課程；地點待確認",
-    "teacher": "待確認",
+    "teacher": "Garett",
     "layer": "mine",
     "category": "ymca",
     "category_label": "YMCA SEN",
-    "salary_excluded": true,
-    "salary_exclusion_reason": "Not counted as confirmed salary; any estimate is maintained privately.",
     "source": "[TENTATIVE] CT-QAT7 Calendar.xlsx, Full Calendar, B238:B249 and B254:B269; received2026-12-01. Same22YMCAbooster dates. Daily7h retained provisionally; Mar22/23 final row labels repeat17:00–17:15, intended end requires confirmation. Tentative; tutor assignment and venue not confirmed.",
-    "salary_pending_reason": "薪酬為獨立暫定估算；任教安排及實際時薪待確認。",
     "teaching_blocks": [
       {
         "start": "09:30",
@@ -4251,20 +4298,23 @@
         "source_cells": "B254:B269"
       }
     ],
-    "previous_source": "2027 Jan-Jun_Booster Calendar_20261105.pdf (SHA256 67290eb87f5a3453edfe16501dde4fe489c6e9c6403386e2a0cd0e5c86560ccd), YMCA QAT7 row, day 11 of 22; tutor, hours and venue not stated; date hold added at Garett's request. Garett supplied the daily times on 2026-11-05: 09:30-12:30 and 13:30-17:30."
+    "previous_source": "2027 Jan-Jun_Booster Calendar_20261105.pdf (SHA256 67290eb87f5a3453edfe16501dde4fe489c6e9c6403386e2a0cd0e5c86560ccd), YMCA QAT7 row, day 11 of 22; tutor, hours and venue not stated; date hold added at Garett's request. Garett supplied the daily times on 2026-11-05: 09:30-12:30 and 13:30-17:30.",
+    "assignment_status": "confirmed",
+    "assignment_confirmation_date": "2026-12-04",
+    "confirmation_source": "Direct user confirmation 2026-12-04: SEN, prison and AI Agent courses all confirmed.",
+    "salary_calculation": "confirmed_course_rate",
+    "confirmed_salary_id": "QAT7-20270115",
+    "official_teaching_hours": 7.0
   },
   {
     "date": "2027-02-26",
-    "status": "unconfirmed",
+    "status": "confirmed",
     "text": "YMCA SEN / (QAT7) / 第12天；09:30-12:30 商業溝通技巧課程 / 13:30-17:30 商業溝通技巧課程；地點待確認",
-    "teacher": "待確認",
+    "teacher": "Garett",
     "layer": "mine",
     "category": "ymca",
     "category_label": "YMCA SEN",
-    "salary_excluded": true,
-    "salary_exclusion_reason": "Not counted as confirmed salary; any estimate is maintained privately.",
     "source": "[TENTATIVE] CT-QAT7 Calendar.xlsx, Full Calendar, F238:F249 and F254:F269; received2026-12-01. Same22YMCAbooster dates. Daily7h retained provisionally; Mar22/23 final row labels repeat17:00–17:15, intended end requires confirmation. Tentative; tutor assignment and venue not confirmed.",
-    "salary_pending_reason": "薪酬為獨立暫定估算；任教安排及實際時薪待確認。",
     "teaching_blocks": [
       {
         "start": "09:30",
@@ -4295,20 +4345,23 @@
         "source_cells": "F254:F269"
       }
     ],
-    "previous_source": "2027 Jan-Jun_Booster Calendar_20261105.pdf (SHA256 67290eb87f5a3453edfe16501dde4fe489c6e9c6403386e2a0cd0e5c86560ccd), YMCA QAT7 row, day 12 of 22; tutor, hours and venue not stated; date hold added at Garett's request. Garett supplied the daily times on 2026-11-05: 09:30-12:30 and 13:30-17:30."
+    "previous_source": "2027 Jan-Jun_Booster Calendar_20261105.pdf (SHA256 67290eb87f5a3453edfe16501dde4fe489c6e9c6403386e2a0cd0e5c86560ccd), YMCA QAT7 row, day 12 of 22; tutor, hours and venue not stated; date hold added at Garett's request. Garett supplied the daily times on 2026-11-05: 09:30-12:30 and 13:30-17:30.",
+    "assignment_status": "confirmed",
+    "assignment_confirmation_date": "2026-12-04",
+    "confirmation_source": "Direct user confirmation 2026-12-04: SEN, prison and AI Agent courses all confirmed.",
+    "salary_calculation": "confirmed_course_rate",
+    "confirmed_salary_id": "QAT7-20270115",
+    "official_teaching_hours": 7.0
   },
   {
     "date": "2027-03-01",
-    "status": "unconfirmed",
+    "status": "confirmed",
     "text": "YMCA SEN / (QAT7) / 第13天；09:30-12:30 商業溝通技巧課程 / 13:30-17:30 商業溝通技巧課程；地點待確認",
-    "teacher": "待確認",
+    "teacher": "Garett",
     "layer": "mine",
     "category": "ymca",
     "category_label": "YMCA SEN",
-    "salary_excluded": true,
-    "salary_exclusion_reason": "Not counted as confirmed salary; any estimate is maintained privately.",
     "source": "[TENTATIVE] CT-QAT7 Calendar.xlsx, Full Calendar, B276:B287 and B292:B307; received2026-12-01. Same22YMCAbooster dates. Daily7h retained provisionally; Mar22/23 final row labels repeat17:00–17:15, intended end requires confirmation. Tentative; tutor assignment and venue not confirmed.",
-    "salary_pending_reason": "薪酬為獨立暫定估算；任教安排及實際時薪待確認。",
     "teaching_blocks": [
       {
         "start": "09:30",
@@ -4339,20 +4392,23 @@
         "source_cells": "B292:B307"
       }
     ],
-    "previous_source": "2027 Jan-Jun_Booster Calendar_20261105.pdf (SHA256 67290eb87f5a3453edfe16501dde4fe489c6e9c6403386e2a0cd0e5c86560ccd), YMCA QAT7 row, day 13 of 22; tutor, hours and venue not stated; date hold added at Garett's request. Garett supplied the daily times on 2026-11-05: 09:30-12:30 and 13:30-17:30."
+    "previous_source": "2027 Jan-Jun_Booster Calendar_20261105.pdf (SHA256 67290eb87f5a3453edfe16501dde4fe489c6e9c6403386e2a0cd0e5c86560ccd), YMCA QAT7 row, day 13 of 22; tutor, hours and venue not stated; date hold added at Garett's request. Garett supplied the daily times on 2026-11-05: 09:30-12:30 and 13:30-17:30.",
+    "assignment_status": "confirmed",
+    "assignment_confirmation_date": "2026-12-04",
+    "confirmation_source": "Direct user confirmation 2026-12-04: SEN, prison and AI Agent courses all confirmed.",
+    "salary_calculation": "confirmed_course_rate",
+    "confirmed_salary_id": "QAT7-20270115",
+    "official_teaching_hours": 7.0
   },
   {
     "date": "2027-03-05",
-    "status": "unconfirmed",
+    "status": "confirmed",
     "text": "YMCA SEN / (QAT7) / 第14天；09:30-12:30 商業溝通技巧課程 / 13:30-17:30 商業溝通技巧課程；地點待確認",
-    "teacher": "待確認",
+    "teacher": "Garett",
     "layer": "mine",
     "category": "ymca",
     "category_label": "YMCA SEN",
-    "salary_excluded": true,
-    "salary_exclusion_reason": "Not counted as confirmed salary; any estimate is maintained privately.",
     "source": "[TENTATIVE] CT-QAT7 Calendar.xlsx, Full Calendar, F276:F287 and F292:F307; received2026-12-01. Same22YMCAbooster dates. Daily7h retained provisionally; Mar22/23 final row labels repeat17:00–17:15, intended end requires confirmation. Tentative; tutor assignment and venue not confirmed.",
-    "salary_pending_reason": "薪酬為獨立暫定估算；任教安排及實際時薪待確認。",
     "teaching_blocks": [
       {
         "start": "09:30",
@@ -4383,20 +4439,23 @@
         "source_cells": "F292:F307"
       }
     ],
-    "previous_source": "2027 Jan-Jun_Booster Calendar_20261105.pdf (SHA256 67290eb87f5a3453edfe16501dde4fe489c6e9c6403386e2a0cd0e5c86560ccd), YMCA QAT7 row, day 14 of 22; tutor, hours and venue not stated; date hold added at Garett's request. Garett supplied the daily times on 2026-11-05: 09:30-12:30 and 13:30-17:30."
+    "previous_source": "2027 Jan-Jun_Booster Calendar_20261105.pdf (SHA256 67290eb87f5a3453edfe16501dde4fe489c6e9c6403386e2a0cd0e5c86560ccd), YMCA QAT7 row, day 14 of 22; tutor, hours and venue not stated; date hold added at Garett's request. Garett supplied the daily times on 2026-11-05: 09:30-12:30 and 13:30-17:30.",
+    "assignment_status": "confirmed",
+    "assignment_confirmation_date": "2026-12-04",
+    "confirmation_source": "Direct user confirmation 2026-12-04: SEN, prison and AI Agent courses all confirmed.",
+    "salary_calculation": "confirmed_course_rate",
+    "confirmed_salary_id": "QAT7-20270115",
+    "official_teaching_hours": 7.0
   },
   {
     "date": "2027-03-08",
-    "status": "unconfirmed",
+    "status": "confirmed",
     "text": "YMCA SEN / (QAT7) / 第15天；09:30-12:30 商業溝通技巧課程 / 13:30-17:30 商業溝通技巧課程；地點待確認",
-    "teacher": "待確認",
+    "teacher": "Garett",
     "layer": "mine",
     "category": "ymca",
     "category_label": "YMCA SEN",
-    "salary_excluded": true,
-    "salary_exclusion_reason": "Not counted as confirmed salary; any estimate is maintained privately.",
     "source": "[TENTATIVE] CT-QAT7 Calendar.xlsx, Full Calendar, B314:B325 and B330:B345; received2026-12-01. Same22YMCAbooster dates. Daily7h retained provisionally; Mar22/23 final row labels repeat17:00–17:15, intended end requires confirmation. Tentative; tutor assignment and venue not confirmed.",
-    "salary_pending_reason": "薪酬為獨立暫定估算；任教安排及實際時薪待確認。",
     "teaching_blocks": [
       {
         "start": "09:30",
@@ -4427,20 +4486,23 @@
         "source_cells": "B330:B345"
       }
     ],
-    "previous_source": "2027 Jan-Jun_Booster Calendar_20261105.pdf (SHA256 67290eb87f5a3453edfe16501dde4fe489c6e9c6403386e2a0cd0e5c86560ccd), YMCA QAT7 row, day 15 of 22; tutor, hours and venue not stated; date hold added at Garett's request. Garett supplied the daily times on 2026-11-05: 09:30-12:30 and 13:30-17:30."
+    "previous_source": "2027 Jan-Jun_Booster Calendar_20261105.pdf (SHA256 67290eb87f5a3453edfe16501dde4fe489c6e9c6403386e2a0cd0e5c86560ccd), YMCA QAT7 row, day 15 of 22; tutor, hours and venue not stated; date hold added at Garett's request. Garett supplied the daily times on 2026-11-05: 09:30-12:30 and 13:30-17:30.",
+    "assignment_status": "confirmed",
+    "assignment_confirmation_date": "2026-12-04",
+    "confirmation_source": "Direct user confirmation 2026-12-04: SEN, prison and AI Agent courses all confirmed.",
+    "salary_calculation": "confirmed_course_rate",
+    "confirmed_salary_id": "QAT7-20270115",
+    "official_teaching_hours": 7.0
   },
   {
     "date": "2027-03-12",
-    "status": "unconfirmed",
+    "status": "confirmed",
     "text": "YMCA SEN / (QAT7) / 第16天；09:30-12:30 商業溝通技巧課程 / 13:30-17:30 商業溝通技巧課程；地點待確認",
-    "teacher": "待確認",
+    "teacher": "Garett",
     "layer": "mine",
     "category": "ymca",
     "category_label": "YMCA SEN",
-    "salary_excluded": true,
-    "salary_exclusion_reason": "Not counted as confirmed salary; any estimate is maintained privately.",
     "source": "[TENTATIVE] CT-QAT7 Calendar.xlsx, Full Calendar, F314:F325 and F330:F345; received2026-12-01. Same22YMCAbooster dates. Daily7h retained provisionally; Mar22/23 final row labels repeat17:00–17:15, intended end requires confirmation. Tentative; tutor assignment and venue not confirmed.",
-    "salary_pending_reason": "薪酬為獨立暫定估算；任教安排及實際時薪待確認。",
     "teaching_blocks": [
       {
         "start": "09:30",
@@ -4471,20 +4533,23 @@
         "source_cells": "F330:F345"
       }
     ],
-    "previous_source": "2027 Jan-Jun_Booster Calendar_20261105.pdf (SHA256 67290eb87f5a3453edfe16501dde4fe489c6e9c6403386e2a0cd0e5c86560ccd), YMCA QAT7 row, day 16 of 22; tutor, hours and venue not stated; date hold added at Garett's request. Garett supplied the daily times on 2026-11-05: 09:30-12:30 and 13:30-17:30."
+    "previous_source": "2027 Jan-Jun_Booster Calendar_20261105.pdf (SHA256 67290eb87f5a3453edfe16501dde4fe489c6e9c6403386e2a0cd0e5c86560ccd), YMCA QAT7 row, day 16 of 22; tutor, hours and venue not stated; date hold added at Garett's request. Garett supplied the daily times on 2026-11-05: 09:30-12:30 and 13:30-17:30.",
+    "assignment_status": "confirmed",
+    "assignment_confirmation_date": "2026-12-04",
+    "confirmation_source": "Direct user confirmation 2026-12-04: SEN, prison and AI Agent courses all confirmed.",
+    "salary_calculation": "confirmed_course_rate",
+    "confirmed_salary_id": "QAT7-20270115",
+    "official_teaching_hours": 7.0
   },
   {
     "date": "2027-03-15",
-    "status": "unconfirmed",
+    "status": "confirmed",
     "text": "YMCA SEN / (QAT7) / 第17天；09:30-12:30 商業溝通技巧課程 / 13:30-17:30 溝通傳意課程；地點待確認",
-    "teacher": "待確認",
+    "teacher": "Garett",
     "layer": "mine",
     "category": "ymca",
     "category_label": "YMCA SEN",
-    "salary_excluded": true,
-    "salary_exclusion_reason": "Not counted as confirmed salary; any estimate is maintained privately.",
     "source": "[TENTATIVE] CT-QAT7 Calendar.xlsx, Full Calendar, B352:B363 and B368:B383; received2026-12-01. Same22YMCAbooster dates. Daily7h retained provisionally; Mar22/23 final row labels repeat17:00–17:15, intended end requires confirmation. Tentative; tutor assignment and venue not confirmed.",
-    "salary_pending_reason": "薪酬為獨立暫定估算；任教安排及實際時薪待確認。",
     "teaching_blocks": [
       {
         "start": "09:30",
@@ -4515,20 +4580,23 @@
         "source_cells": "B368:B383"
       }
     ],
-    "previous_source": "2027 Jan-Jun_Booster Calendar_20261105.pdf (SHA256 67290eb87f5a3453edfe16501dde4fe489c6e9c6403386e2a0cd0e5c86560ccd), YMCA QAT7 row, day 17 of 22; tutor, hours and venue not stated; date hold added at Garett's request. Garett supplied the daily times on 2026-11-05: 09:30-12:30 and 13:30-17:30."
+    "previous_source": "2027 Jan-Jun_Booster Calendar_20261105.pdf (SHA256 67290eb87f5a3453edfe16501dde4fe489c6e9c6403386e2a0cd0e5c86560ccd), YMCA QAT7 row, day 17 of 22; tutor, hours and venue not stated; date hold added at Garett's request. Garett supplied the daily times on 2026-11-05: 09:30-12:30 and 13:30-17:30.",
+    "assignment_status": "confirmed",
+    "assignment_confirmation_date": "2026-12-04",
+    "confirmation_source": "Direct user confirmation 2026-12-04: SEN, prison and AI Agent courses all confirmed.",
+    "salary_calculation": "confirmed_course_rate",
+    "confirmed_salary_id": "QAT7-20270115",
+    "official_teaching_hours": 7.0
   },
   {
     "date": "2027-03-19",
-    "status": "unconfirmed",
+    "status": "confirmed",
     "text": "YMCA SEN / (QAT7) / 第18天；09:30-12:30 溝通傳意課程 / 13:30-17:30 溝通傳意課程；地點待確認",
-    "teacher": "待確認",
+    "teacher": "Garett",
     "layer": "mine",
     "category": "ymca",
     "category_label": "YMCA SEN",
-    "salary_excluded": true,
-    "salary_exclusion_reason": "Not counted as confirmed salary; any estimate is maintained privately.",
     "source": "[TENTATIVE] CT-QAT7 Calendar.xlsx, Full Calendar, F352:F363 and F368:F383; received2026-12-01. Same22YMCAbooster dates. Daily7h retained provisionally; Mar22/23 final row labels repeat17:00–17:15, intended end requires confirmation. Tentative; tutor assignment and venue not confirmed.",
-    "salary_pending_reason": "薪酬為獨立暫定估算；任教安排及實際時薪待確認。",
     "teaching_blocks": [
       {
         "start": "09:30",
@@ -4559,20 +4627,23 @@
         "source_cells": "F368:F383"
       }
     ],
-    "previous_source": "2027 Jan-Jun_Booster Calendar_20261105.pdf (SHA256 67290eb87f5a3453edfe16501dde4fe489c6e9c6403386e2a0cd0e5c86560ccd), YMCA QAT7 row, day 18 of 22; tutor, hours and venue not stated; date hold added at Garett's request. Garett supplied the daily times on 2026-11-05: 09:30-12:30 and 13:30-17:30."
+    "previous_source": "2027 Jan-Jun_Booster Calendar_20261105.pdf (SHA256 67290eb87f5a3453edfe16501dde4fe489c6e9c6403386e2a0cd0e5c86560ccd), YMCA QAT7 row, day 18 of 22; tutor, hours and venue not stated; date hold added at Garett's request. Garett supplied the daily times on 2026-11-05: 09:30-12:30 and 13:30-17:30.",
+    "assignment_status": "confirmed",
+    "assignment_confirmation_date": "2026-12-04",
+    "confirmation_source": "Direct user confirmation 2026-12-04: SEN, prison and AI Agent courses all confirmed.",
+    "salary_calculation": "confirmed_course_rate",
+    "confirmed_salary_id": "QAT7-20270115",
+    "official_teaching_hours": 7.0
   },
   {
     "date": "2027-03-22",
-    "status": "unconfirmed",
+    "status": "confirmed",
     "text": "YMCA SEN / (QAT7) / 第19天；09:30-12:30 溝通傳意課程 / 13:30-17:30 溝通傳意課程；地點待確認；暫留17:30，下課時間待確認（原表末兩列重複17:00-17:15）",
-    "teacher": "待確認",
+    "teacher": "Garett",
     "layer": "mine",
     "category": "ymca",
     "category_label": "YMCA SEN",
-    "salary_excluded": true,
-    "salary_exclusion_reason": "Not counted as confirmed salary; any estimate is maintained privately.",
     "source": "[TENTATIVE] CT-QAT7 Calendar.xlsx, Full Calendar, B390:B401 and B406:B421; received2026-12-01. Same22YMCAbooster dates. Daily7h retained provisionally; Mar22/23 final row labels repeat17:00–17:15, intended end requires confirmation. Tentative; tutor assignment and venue not confirmed.",
-    "salary_pending_reason": "薪酬為獨立暫定估算；任教安排及實際時薪待確認。",
     "teaching_blocks": [
       {
         "start": "09:30",
@@ -4608,20 +4679,23 @@
         "basis": "Prior explicit daily17:30 end retained provisionally; source A420/A421 duplicate17:00–17:15, intended final end unconfirmed."
       }
     ],
-    "previous_source": "2027 Jan-Jun_Booster Calendar_20261105.pdf (SHA256 67290eb87f5a3453edfe16501dde4fe489c6e9c6403386e2a0cd0e5c86560ccd), YMCA QAT7 row, day 19 of 22; tutor, hours and venue not stated; date hold added at Garett's request. Garett supplied the daily times on 2026-11-05: 09:30-12:30 and 13:30-17:30."
+    "previous_source": "2027 Jan-Jun_Booster Calendar_20261105.pdf (SHA256 67290eb87f5a3453edfe16501dde4fe489c6e9c6403386e2a0cd0e5c86560ccd), YMCA QAT7 row, day 19 of 22; tutor, hours and venue not stated; date hold added at Garett's request. Garett supplied the daily times on 2026-11-05: 09:30-12:30 and 13:30-17:30.",
+    "assignment_status": "confirmed",
+    "assignment_confirmation_date": "2026-12-04",
+    "confirmation_source": "Direct user confirmation 2026-12-04: SEN, prison and AI Agent courses all confirmed.",
+    "salary_calculation": "confirmed_course_rate",
+    "confirmed_salary_id": "QAT7-20270115",
+    "official_teaching_hours": 7.0
   },
   {
     "date": "2027-03-23",
-    "status": "unconfirmed",
+    "status": "confirmed",
     "text": "YMCA SEN / (QAT7) / 第20天；09:30-12:30 溝通傳意課程 / 13:30-17:30 溝通傳意課程；地點待確認；暫留17:30，下課時間待確認（原表末兩列重複17:00-17:15）",
-    "teacher": "待確認",
+    "teacher": "Garett",
     "layer": "mine",
     "category": "ymca",
     "category_label": "YMCA SEN",
-    "salary_excluded": true,
-    "salary_exclusion_reason": "Not counted as confirmed salary; any estimate is maintained privately.",
     "source": "[TENTATIVE] CT-QAT7 Calendar.xlsx, Full Calendar, C390:C401 and C406:C421; received2026-12-01. Same22YMCAbooster dates. Daily7h retained provisionally; Mar22/23 final row labels repeat17:00–17:15, intended end requires confirmation. Tentative; tutor assignment and venue not confirmed.",
-    "salary_pending_reason": "薪酬為獨立暫定估算；任教安排及實際時薪待確認。",
     "teaching_blocks": [
       {
         "start": "09:30",
@@ -4657,20 +4731,23 @@
         "basis": "Prior explicit daily17:30 end retained provisionally; source A420/A421 duplicate17:00–17:15, intended final end unconfirmed."
       }
     ],
-    "previous_source": "2027 Jan-Jun_Booster Calendar_20261105.pdf (SHA256 67290eb87f5a3453edfe16501dde4fe489c6e9c6403386e2a0cd0e5c86560ccd), YMCA QAT7 row, day 20 of 22; tutor, hours and venue not stated; date hold added at Garett's request. Garett supplied the daily times on 2026-11-05: 09:30-12:30 and 13:30-17:30."
+    "previous_source": "2027 Jan-Jun_Booster Calendar_20261105.pdf (SHA256 67290eb87f5a3453edfe16501dde4fe489c6e9c6403386e2a0cd0e5c86560ccd), YMCA QAT7 row, day 20 of 22; tutor, hours and venue not stated; date hold added at Garett's request. Garett supplied the daily times on 2026-11-05: 09:30-12:30 and 13:30-17:30.",
+    "assignment_status": "confirmed",
+    "assignment_confirmation_date": "2026-12-04",
+    "confirmation_source": "Direct user confirmation 2026-12-04: SEN, prison and AI Agent courses all confirmed.",
+    "salary_calculation": "confirmed_course_rate",
+    "confirmed_salary_id": "QAT7-20270115",
+    "official_teaching_hours": 7.0
   },
   {
     "date": "2027-03-30",
-    "status": "unconfirmed",
+    "status": "confirmed",
     "text": "YMCA SEN / (QAT7) / 第21天；09:30-12:30 溝通傳意課程 / 13:30-17:30 溝通傳意課程；地點待確認",
-    "teacher": "待確認",
+    "teacher": "Garett",
     "layer": "mine",
     "category": "ymca",
     "category_label": "YMCA SEN",
-    "salary_excluded": true,
-    "salary_exclusion_reason": "Not counted as confirmed salary; any estimate is maintained privately.",
     "source": "[TENTATIVE] CT-QAT7 Calendar.xlsx, Full Calendar, C428:C439 and C444:C459; received2026-12-01. Same22YMCAbooster dates. Daily7h retained provisionally; Mar22/23 final row labels repeat17:00–17:15, intended end requires confirmation. Tentative; tutor assignment and venue not confirmed.",
-    "salary_pending_reason": "薪酬為獨立暫定估算；任教安排及實際時薪待確認。",
     "teaching_blocks": [
       {
         "start": "09:30",
@@ -4701,20 +4778,23 @@
         "source_cells": "C444:C459"
       }
     ],
-    "previous_source": "2027 Jan-Jun_Booster Calendar_20261105.pdf (SHA256 67290eb87f5a3453edfe16501dde4fe489c6e9c6403386e2a0cd0e5c86560ccd), YMCA QAT7 row, day 21 of 22; tutor, hours and venue not stated; date hold added at Garett's request. Garett supplied the daily times on 2026-11-05: 09:30-12:30 and 13:30-17:30."
+    "previous_source": "2027 Jan-Jun_Booster Calendar_20261105.pdf (SHA256 67290eb87f5a3453edfe16501dde4fe489c6e9c6403386e2a0cd0e5c86560ccd), YMCA QAT7 row, day 21 of 22; tutor, hours and venue not stated; date hold added at Garett's request. Garett supplied the daily times on 2026-11-05: 09:30-12:30 and 13:30-17:30.",
+    "assignment_status": "confirmed",
+    "assignment_confirmation_date": "2026-12-04",
+    "confirmation_source": "Direct user confirmation 2026-12-04: SEN, prison and AI Agent courses all confirmed.",
+    "salary_calculation": "confirmed_course_rate",
+    "confirmed_salary_id": "QAT7-20270115",
+    "official_teaching_hours": 7.0
   },
   {
     "date": "2027-03-31",
-    "status": "unconfirmed",
+    "status": "confirmed",
     "text": "YMCA SEN / (QAT7) / 第22天；09:30-12:30 溝通傳意課程 / 13:30-17:30 溝通傳意課程；地點待確認",
-    "teacher": "待確認",
+    "teacher": "Garett",
     "layer": "mine",
     "category": "ymca",
     "category_label": "YMCA SEN",
-    "salary_excluded": true,
-    "salary_exclusion_reason": "Not counted as confirmed salary; any estimate is maintained privately.",
     "source": "[TENTATIVE] CT-QAT7 Calendar.xlsx, Full Calendar, D428:D439 and D444:D459; received2026-12-01. Same22YMCAbooster dates. Daily7h retained provisionally; Mar22/23 final row labels repeat17:00–17:15, intended end requires confirmation. Tentative; tutor assignment and venue not confirmed.",
-    "salary_pending_reason": "薪酬為獨立暫定估算；任教安排及實際時薪待確認。",
     "teaching_blocks": [
       {
         "start": "09:30",
@@ -4745,7 +4825,13 @@
         "source_cells": "D444:D459"
       }
     ],
-    "previous_source": "2027 Jan-Jun_Booster Calendar_20261105.pdf (SHA256 67290eb87f5a3453edfe16501dde4fe489c6e9c6403386e2a0cd0e5c86560ccd), YMCA QAT7 row, day 22 of 22; tutor, hours and venue not stated; date hold added at Garett's request. Garett supplied the daily times on 2026-11-05: 09:30-12:30 and 13:30-17:30."
+    "previous_source": "2027 Jan-Jun_Booster Calendar_20261105.pdf (SHA256 67290eb87f5a3453edfe16501dde4fe489c6e9c6403386e2a0cd0e5c86560ccd), YMCA QAT7 row, day 22 of 22; tutor, hours and venue not stated; date hold added at Garett's request. Garett supplied the daily times on 2026-11-05: 09:30-12:30 and 13:30-17:30.",
+    "assignment_status": "confirmed",
+    "assignment_confirmation_date": "2026-12-04",
+    "confirmation_source": "Direct user confirmation 2026-12-04: SEN, prison and AI Agent courses all confirmed.",
+    "salary_calculation": "confirmed_course_rate",
+    "confirmed_salary_id": "QAT7-20270115",
+    "official_teaching_hours": 7.0
   },
   {
     "date": "2027-01-14",
@@ -5132,10 +5218,10 @@
     "source": "Photo 1.jpg supplied by Garett 2026-12-03; available AM/PM slots. Garett explicitly requested all13 sessions be added, each3h,total39h. Year2027 inferred from upcoming Jan-Feb timetable context. Exact times and formal course name/code not supplied.",
     "assignment_status": "confirmed",
     "reservation_requested_on": "2026-12-03",
-    "salary_excluded": true,
-    "salary_pending_reason": "任教已確認；時薪及付款安排待確認，金額未計入薪酬合計。",
-    "assignment_confirmation_date": "2026-12-03",
-    "confirmation_source": "Direct user instruction 2026-12-03: mark all these stanley lesson, confirmed now"
+    "assignment_confirmation_date": "2026-12-04",
+    "confirmation_source": "Direct user confirmation 2026-12-04: SEN, prison and AI Agent courses all confirmed.",
+    "salary_calculation": "confirmed_course_rate",
+    "confirmed_salary_id": "STANLEY-20270120"
   },
   {
     "date": "2027-01-23",
@@ -5160,10 +5246,10 @@
     "source": "Photo 1.jpg supplied by Garett 2026-12-03; available AM/PM slots. Garett explicitly requested all13 sessions be added, each3h,total39h. Year2027 inferred from upcoming Jan-Feb timetable context. Exact times and formal course name/code not supplied.",
     "assignment_status": "confirmed",
     "reservation_requested_on": "2026-12-03",
-    "salary_excluded": true,
-    "salary_pending_reason": "任教已確認；時薪及付款安排待確認，金額未計入薪酬合計。",
-    "assignment_confirmation_date": "2026-12-03",
-    "confirmation_source": "Direct user instruction 2026-12-03: mark all these stanley lesson, confirmed now"
+    "assignment_confirmation_date": "2026-12-04",
+    "confirmation_source": "Direct user confirmation 2026-12-04: SEN, prison and AI Agent courses all confirmed.",
+    "salary_calculation": "confirmed_course_rate",
+    "confirmed_salary_id": "STANLEY-20270120"
   },
   {
     "date": "2027-01-23",
@@ -5188,10 +5274,10 @@
     "source": "Photo 1.jpg supplied by Garett 2026-12-03; available AM/PM slots. Garett explicitly requested all13 sessions be added, each3h,total39h. Year2027 inferred from upcoming Jan-Feb timetable context. Exact times and formal course name/code not supplied.",
     "assignment_status": "confirmed",
     "reservation_requested_on": "2026-12-03",
-    "salary_excluded": true,
-    "salary_pending_reason": "任教已確認；時薪及付款安排待確認，金額未計入薪酬合計。",
-    "assignment_confirmation_date": "2026-12-03",
-    "confirmation_source": "Direct user instruction 2026-12-03: mark all these stanley lesson, confirmed now"
+    "assignment_confirmation_date": "2026-12-04",
+    "confirmation_source": "Direct user confirmation 2026-12-04: SEN, prison and AI Agent courses all confirmed.",
+    "salary_calculation": "confirmed_course_rate",
+    "confirmed_salary_id": "STANLEY-20270120"
   },
   {
     "date": "2027-01-26",
@@ -5216,10 +5302,10 @@
     "source": "Photo 1.jpg supplied by Garett 2026-12-03; available AM/PM slots. Garett explicitly requested all13 sessions be added, each3h,total39h. Year2027 inferred from upcoming Jan-Feb timetable context. Exact times and formal course name/code not supplied.",
     "assignment_status": "confirmed",
     "reservation_requested_on": "2026-12-03",
-    "salary_excluded": true,
-    "salary_pending_reason": "任教已確認；時薪及付款安排待確認，金額未計入薪酬合計。",
-    "assignment_confirmation_date": "2026-12-03",
-    "confirmation_source": "Direct user instruction 2026-12-03: mark all these stanley lesson, confirmed now"
+    "assignment_confirmation_date": "2026-12-04",
+    "confirmation_source": "Direct user confirmation 2026-12-04: SEN, prison and AI Agent courses all confirmed.",
+    "salary_calculation": "confirmed_course_rate",
+    "confirmed_salary_id": "STANLEY-20270120"
   },
   {
     "date": "2027-01-27",
@@ -5244,10 +5330,10 @@
     "source": "Photo 1.jpg supplied by Garett 2026-12-03; available AM/PM slots. Garett explicitly requested all13 sessions be added, each3h,total39h. Year2027 inferred from upcoming Jan-Feb timetable context. Exact times and formal course name/code not supplied.",
     "assignment_status": "confirmed",
     "reservation_requested_on": "2026-12-03",
-    "salary_excluded": true,
-    "salary_pending_reason": "任教已確認；時薪及付款安排待確認，金額未計入薪酬合計。",
-    "assignment_confirmation_date": "2026-12-03",
-    "confirmation_source": "Direct user instruction 2026-12-03: mark all these stanley lesson, confirmed now"
+    "assignment_confirmation_date": "2026-12-04",
+    "confirmation_source": "Direct user confirmation 2026-12-04: SEN, prison and AI Agent courses all confirmed.",
+    "salary_calculation": "confirmed_course_rate",
+    "confirmed_salary_id": "STANLEY-20270120"
   },
   {
     "date": "2027-01-28",
@@ -5272,10 +5358,10 @@
     "source": "Photo 1.jpg supplied by Garett 2026-12-03; available AM/PM slots. Garett explicitly requested all13 sessions be added, each3h,total39h. Year2027 inferred from upcoming Jan-Feb timetable context. Exact times and formal course name/code not supplied.",
     "assignment_status": "confirmed",
     "reservation_requested_on": "2026-12-03",
-    "salary_excluded": true,
-    "salary_pending_reason": "任教已確認；時薪及付款安排待確認，金額未計入薪酬合計。",
-    "assignment_confirmation_date": "2026-12-03",
-    "confirmation_source": "Direct user instruction 2026-12-03: mark all these stanley lesson, confirmed now"
+    "assignment_confirmation_date": "2026-12-04",
+    "confirmation_source": "Direct user confirmation 2026-12-04: SEN, prison and AI Agent courses all confirmed.",
+    "salary_calculation": "confirmed_course_rate",
+    "confirmed_salary_id": "STANLEY-20270120"
   },
   {
     "date": "2027-01-30",
@@ -5300,10 +5386,10 @@
     "source": "Photo 1.jpg supplied by Garett 2026-12-03; available AM/PM slots. Garett explicitly requested all13 sessions be added, each3h,total39h. Year2027 inferred from upcoming Jan-Feb timetable context. Exact times and formal course name/code not supplied.",
     "assignment_status": "confirmed",
     "reservation_requested_on": "2026-12-03",
-    "salary_excluded": true,
-    "salary_pending_reason": "任教已確認；時薪及付款安排待確認，金額未計入薪酬合計。",
-    "assignment_confirmation_date": "2026-12-03",
-    "confirmation_source": "Direct user instruction 2026-12-03: mark all these stanley lesson, confirmed now"
+    "assignment_confirmation_date": "2026-12-04",
+    "confirmation_source": "Direct user confirmation 2026-12-04: SEN, prison and AI Agent courses all confirmed.",
+    "salary_calculation": "confirmed_course_rate",
+    "confirmed_salary_id": "STANLEY-20270120"
   },
   {
     "date": "2027-01-30",
@@ -5328,10 +5414,10 @@
     "source": "Photo 1.jpg supplied by Garett 2026-12-03; available AM/PM slots. Garett explicitly requested all13 sessions be added, each3h,total39h. Year2027 inferred from upcoming Jan-Feb timetable context. Exact times and formal course name/code not supplied.",
     "assignment_status": "confirmed",
     "reservation_requested_on": "2026-12-03",
-    "salary_excluded": true,
-    "salary_pending_reason": "任教已確認；時薪及付款安排待確認，金額未計入薪酬合計。",
-    "assignment_confirmation_date": "2026-12-03",
-    "confirmation_source": "Direct user instruction 2026-12-03: mark all these stanley lesson, confirmed now"
+    "assignment_confirmation_date": "2026-12-04",
+    "confirmation_source": "Direct user confirmation 2026-12-04: SEN, prison and AI Agent courses all confirmed.",
+    "salary_calculation": "confirmed_course_rate",
+    "confirmed_salary_id": "STANLEY-20270120"
   },
   {
     "date": "2027-02-02",
@@ -5356,10 +5442,10 @@
     "source": "Photo 1.jpg supplied by Garett 2026-12-03; available AM/PM slots. Garett explicitly requested all13 sessions be added, each3h,total39h. Year2027 inferred from upcoming Jan-Feb timetable context. Exact times and formal course name/code not supplied.",
     "assignment_status": "confirmed",
     "reservation_requested_on": "2026-12-03",
-    "salary_excluded": true,
-    "salary_pending_reason": "任教已確認；時薪及付款安排待確認，金額未計入薪酬合計。",
-    "assignment_confirmation_date": "2026-12-03",
-    "confirmation_source": "Direct user instruction 2026-12-03: mark all these stanley lesson, confirmed now"
+    "assignment_confirmation_date": "2026-12-04",
+    "confirmation_source": "Direct user confirmation 2026-12-04: SEN, prison and AI Agent courses all confirmed.",
+    "salary_calculation": "confirmed_course_rate",
+    "confirmed_salary_id": "STANLEY-20270120"
   },
   {
     "date": "2027-02-03",
@@ -5384,10 +5470,10 @@
     "source": "Photo 1.jpg supplied by Garett 2026-12-03; available AM/PM slots. Garett explicitly requested all13 sessions be added, each3h,total39h. Year2027 inferred from upcoming Jan-Feb timetable context. Exact times and formal course name/code not supplied.",
     "assignment_status": "confirmed",
     "reservation_requested_on": "2026-12-03",
-    "salary_excluded": true,
-    "salary_pending_reason": "任教已確認；時薪及付款安排待確認，金額未計入薪酬合計。",
-    "assignment_confirmation_date": "2026-12-03",
-    "confirmation_source": "Direct user instruction 2026-12-03: mark all these stanley lesson, confirmed now"
+    "assignment_confirmation_date": "2026-12-04",
+    "confirmation_source": "Direct user confirmation 2026-12-04: SEN, prison and AI Agent courses all confirmed.",
+    "salary_calculation": "confirmed_course_rate",
+    "confirmed_salary_id": "STANLEY-20270120"
   },
   {
     "date": "2027-02-04",
@@ -5412,10 +5498,10 @@
     "source": "Photo 1.jpg supplied by Garett 2026-12-03; available AM/PM slots. Garett explicitly requested all13 sessions be added, each3h,total39h. Year2027 inferred from upcoming Jan-Feb timetable context. Exact times and formal course name/code not supplied.",
     "assignment_status": "confirmed",
     "reservation_requested_on": "2026-12-03",
-    "salary_excluded": true,
-    "salary_pending_reason": "任教已確認；時薪及付款安排待確認，金額未計入薪酬合計。",
-    "assignment_confirmation_date": "2026-12-03",
-    "confirmation_source": "Direct user instruction 2026-12-03: mark all these stanley lesson, confirmed now"
+    "assignment_confirmation_date": "2026-12-04",
+    "confirmation_source": "Direct user confirmation 2026-12-04: SEN, prison and AI Agent courses all confirmed.",
+    "salary_calculation": "confirmed_course_rate",
+    "confirmed_salary_id": "STANLEY-20270120"
   },
   {
     "date": "2027-02-10",
@@ -5440,10 +5526,10 @@
     "source": "Photo 1.jpg supplied by Garett 2026-12-03; available AM/PM slots. Garett explicitly requested all13 sessions be added, each3h,total39h. Year2027 inferred from upcoming Jan-Feb timetable context. Exact times and formal course name/code not supplied.",
     "assignment_status": "confirmed",
     "reservation_requested_on": "2026-12-03",
-    "salary_excluded": true,
-    "salary_pending_reason": "任教已確認；時薪及付款安排待確認，金額未計入薪酬合計。",
-    "assignment_confirmation_date": "2026-12-03",
-    "confirmation_source": "Direct user instruction 2026-12-03: mark all these stanley lesson, confirmed now"
+    "assignment_confirmation_date": "2026-12-04",
+    "confirmation_source": "Direct user confirmation 2026-12-04: SEN, prison and AI Agent courses all confirmed.",
+    "salary_calculation": "confirmed_course_rate",
+    "confirmed_salary_id": "STANLEY-20270120"
   },
   {
     "date": "2027-02-11",
@@ -5468,9 +5554,9 @@
     "source": "Photo 1.jpg supplied by Garett 2026-12-03; available AM/PM slots. Garett explicitly requested all13 sessions be added, each3h,total39h. Year2027 inferred from upcoming Jan-Feb timetable context. Exact times and formal course name/code not supplied.",
     "assignment_status": "confirmed",
     "reservation_requested_on": "2026-12-03",
-    "salary_excluded": true,
-    "salary_pending_reason": "任教已確認；時薪及付款安排待確認，金額未計入薪酬合計。",
-    "assignment_confirmation_date": "2026-12-03",
-    "confirmation_source": "Direct user instruction 2026-12-03: mark all these stanley lesson, confirmed now"
+    "assignment_confirmation_date": "2026-12-04",
+    "confirmation_source": "Direct user confirmation 2026-12-04: SEN, prison and AI Agent courses all confirmed.",
+    "salary_calculation": "confirmed_course_rate",
+    "confirmed_salary_id": "STANLEY-20270120"
   }
 ]

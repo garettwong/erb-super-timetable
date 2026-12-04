@@ -8,13 +8,13 @@
   "context_events": 315,
   "class_spans": 33,
   "first_lesson_markers": 31,
-  "first_personal_lesson_markers": 31,
-  "comparison_baseline": "versions/2026-12-03-V51",
-  "comparison_label": "V52",
-  "changed_in_version": 13,
+  "first_personal_lesson_markers": 32,
+  "comparison_baseline": "versions/2026-12-03-V52",
+  "comparison_label": "V53",
+  "changed_in_version": 26,
   "counts": {
-    "confirmed": 394,
-    "unconfirmed": 49,
+    "confirmed": 420,
+    "unconfirmed": 23,
     "note": 7
   },
   "layers": {
@@ -117,5 +117,11 @@
     "status": "confirmed",
     "exact_times": "pending",
     "confirmed_on": "2026-12-03"
+  },
+  "course_confirmation_revision": {
+    "confirmed_on": "2026-12-04",
+    "qat7_days": 22,
+    "stanley_sessions": 13,
+    "ai_agent_sessions": 4
   }
 }

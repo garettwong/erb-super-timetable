@@ -42,6 +42,10 @@ window.mountCashflow=function(data){
   pending.textContent=proposals.length+' 個待確認課程 · 已可估算 '+cash(proposals.reduce((total,r)=>total+(r.amount||0),0))+(proposals.some(r=>r.amount===null)?'，另有 '+proposals.filter(r=>r.amount===null).length+' 個課程金額待定':'');
   const list=document.createElement('section');list.id='pendingSalaryCourses';list.innerHTML='<h3>Unconfirmed · 待確認課程明細</h3><div class="cf-items">'+proposals.map(r=>'<article class="cf-item"><b>'+esc(r.label)+'</b><p>'+r.lesson_count+' 節 · '+r.hours+' 小時</p><strong class="cf-amount">'+(r.amount===null?'金額待定':cash(r.amount))+'</strong><p>'+ (r.rate===null?'時薪待確認':cash(r.rate)+'/小時（估算）')+'</p><small>'+esc(r.basis)+'</small></article>').join('')+'</div><p class="cf-muted">這是擬任教工作的估算；撞期須先解決，不能視為可同時收取的保證收入。</p>';work.append(list);
  }
+ const confirmedCourses=data.confirmed_courses||[];
+ if(confirmedCourses.length){
+  const list=document.createElement('section');list.id='confirmedSalaryCourses';list.innerHTML='<h3>已確認課程及時薪</h3><div class="cf-items">'+confirmedCourses.map(r=>'<article class="cf-item" data-course-id="'+esc(r.id)+'"><b>'+esc(r.label)+'</b><p>'+r.lesson_count+' '+esc(r.unit||'節')+' · '+r.hours+' 小時</p><strong class="cf-amount">'+cash(r.amount)+'</strong><p>'+cash(r.rate)+'/小時 · 已確認</p><small>'+esc(r.basis)+'</small></article>').join('')+'</div>';work.append(list);
+ }
  const unpriced=data.unpriced_courses||[];
  if(unpriced.length){const box=document.createElement('div');box.id='salaryUnpriced';box.innerHTML='<h3>課堂收費待確認</h3>'+unpriced.map(r=>'<p><b>'+esc(r.label)+'</b><br>'+esc(r.dates.join('、'))+' · '+esc(r.time)+'<br>'+esc(r.reason)+'</p>').join('');work.append(box);}
  main.prepend(work);

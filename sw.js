@@ -1,4 +1,4 @@
-const BUILD_ID = 'v52-stanley-confirmed-20261203';
+const BUILD_ID = 'v53-confirmed-course-rates-20261204';
 
 self.addEventListener('install', event => {
   self.skipWaiting();
